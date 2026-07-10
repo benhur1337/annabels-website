@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1500" viewBox="0 0 1200 1500">
+  <rect width="1200" height="1500" fill="#edeedf"/>
+  <circle cx="320" cy="300" r="130" fill="#d9a03c" opacity="0.55"/>
+  <path d="M-100 1060 Q 300 850 700 1010 T 1300 960 V 1500 H -100 Z" fill="#5c6f4e" opacity="0.25"/>
+  <path d="M520 1500 Q 560 1150 600 980 Q 640 1150 680 1500 Z" fill="#f7f5ec" opacity="0.85"/>
+  <path d="M780 620 C 700 700 700 810 780 890 C 860 810 860 700 780 620 Z" fill="#5c6f4e" opacity="0.5"/>
+  <path d="M420 700 C 355 765 355 855 420 920 C 485 855 485 765 420 700 Z" fill="#5c6f4e" opacity="0.38"/>
+  <path d="M-100 1280 Q 400 1090 820 1240 T 1300 1200 V 1500 H -100 Z" fill="#5c6f4e" opacity="0.45"/>
+  <text x="600" y="1380" text-anchor="middle" fill="#26382c" opacity="0.65" font-family="Montserrat, Helvetica, Arial, sans-serif" font-size="34" letter-spacing="8" font-weight="600">PHOTO COMING SOON</text>
+  <text x="600" y="1432" text-anchor="middle" fill="#26382c" opacity="0.45" font-family="Montserrat, Helvetica, Arial, sans-serif" font-size="26" letter-spacing="4">THE GARDEN PATH TO OUR GATE</text>
+</svg>
