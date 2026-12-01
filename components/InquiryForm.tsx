@@ -1,6 +1,7 @@
 "use client";
 
 import { ArrowUpRight } from "lucide-react";
+import { useTranslations } from "next-intl";
 import { useState, type FormEvent } from "react";
 
 type InquiryFormProps = {
@@ -8,11 +9,11 @@ type InquiryFormProps = {
 };
 
 export function InquiryForm({ kind }: InquiryFormProps) {
+  const t = useTranslations("InquiryForm");
   const isTour = kind === "tour";
   const [status, setStatus] = useState<"idle" | "submitting" | "success" | "error">(
     "idle",
   );
-  const [errorMessage, setErrorMessage] = useState("");
 
   async function handleSubmit(event: FormEvent<HTMLFormElement>) {
     event.preventDefault();
@@ -21,7 +22,6 @@ export function InquiryForm({ kind }: InquiryFormProps) {
     const formData = new FormData(form);
 
     setStatus("submitting");
-    setErrorMessage("");
 
     try {
       const response = await fetch("/api/inquiries", {
@@ -40,20 +40,14 @@ export function InquiryForm({ kind }: InquiryFormProps) {
           website: formData.get("website"),
         }),
       });
-      const result = (await response.json()) as { error?: string };
 
       if (!response.ok) {
-        throw new Error(result.error || "We couldn't send your message.");
+        throw new Error("Request failed");
       }
 
       form.reset();
       setStatus("success");
-    } catch (error) {
-      setErrorMessage(
-        error instanceof Error
-          ? error.message
-          : "We couldn't send your message. Please try again.",
-      );
+    } catch {
       setStatus("error");
     }
   }
@@ -71,53 +65,55 @@ export function InquiryForm({ kind }: InquiryFormProps) {
       </label>
       <div className="form-grid">
         <label>
-          <span>Your name</span>
+          <span>{t("yourName")}</span>
           <input name="name" type="text" autoComplete="name" required />
         </label>
         <label>
-          <span>Email address</span>
+          <span>{t("emailAddress")}</span>
           <input name="email" type="email" autoComplete="email" required />
         </label>
         <label>
-          <span>Telephone</span>
+          <span>{t("telephone")}</span>
           <input name="telephone" type="tel" autoComplete="tel" />
         </label>
         {isTour ? (
           <>
             <label>
-              <span>Child&apos;s age</span>
+              <span>{t("childAge")}</span>
               <input name="child-age" type="text" required />
             </label>
             <label>
-              <span>Preferred date</span>
+              <span>{t("preferredDate")}</span>
               <input name="preferred-date" type="date" required />
             </label>
             <label>
-              <span>Preferred time</span>
+              <span>{t("preferredTime")}</span>
               <select name="preferred-time" defaultValue="" required>
                 <option value="" disabled>
-                  Select a time
+                  {t("selectATime")}
                 </option>
-                <option>Morning</option>
-                <option>Afternoon</option>
+                <option value="Morning">{t("timeMorning")}</option>
+                <option value="Afternoon">{t("timeAfternoon")}</option>
               </select>
             </label>
           </>
         ) : (
           <label>
-            <span>How can we help?</span>
+            <span>{t("howCanWeHelp")}</span>
             <select name="enquiry-type" defaultValue="General enquiry">
-              <option>General enquiry</option>
-              <option>Admissions</option>
-              <option>School tour</option>
-              <option>Current families</option>
+              <option value="General enquiry">{t("enquiryGeneral")}</option>
+              <option value="Admissions">{t("enquiryAdmissions")}</option>
+              <option value="School tour">{t("enquirySchoolTour")}</option>
+              <option value="Current families">
+                {t("enquiryCurrentFamilies")}
+              </option>
             </select>
           </label>
         )}
       </div>
 
       <label>
-        <span>{isTour ? "Anything we should know?" : "Your message"}</span>
+        <span>{isTour ? t("anythingWeShouldKnow") : t("yourMessage")}</span>
         <textarea name="message" rows={6} required={!isTour} />
       </label>
 
@@ -127,10 +123,10 @@ export function InquiryForm({ kind }: InquiryFormProps) {
         disabled={status === "submitting"}
       >
         {status === "submitting"
-          ? "Sending…"
+          ? t("submitting")
           : isTour
-            ? "Request a tour"
-            : "Send your message"}
+            ? t("submitTour")
+            : t("submitContact")}
         <ArrowUpRight aria-hidden="true" />
       </button>
       <p
@@ -141,11 +137,11 @@ export function InquiryForm({ kind }: InquiryFormProps) {
       >
         {status === "success"
           ? isTour
-            ? "Thank you. Your tour request has been sent to our team."
-            : "Thank you. Your message has been sent to our team."
+            ? t("successTour")
+            : t("successContact")
           : status === "error"
-            ? errorMessage
-            : "Your details will be sent securely to the Annabel's team."}
+            ? t("error")
+            : t("note")}
       </p>
     </form>
   );

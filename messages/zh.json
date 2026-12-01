@@ -1,0 +1,717 @@
+{
+  "Metadata": {
+    "title": "Annabel's Early Years | 曼谷国际幼儿园",
+    "description": "位于曼谷伊卡迈（Ekkamai）的温馨自然国际幼儿园，招收 1–6 岁儿童。"
+  },
+  "LocaleSwitcher": {
+    "label": "切换语言"
+  },
+  "Navigation": {
+    "funRun": "欢乐跑",
+    "home": "首页",
+    "philosophy": "教育理念",
+    "accreditation": "资质认证",
+    "playgroups": "亲子游戏小组",
+    "blog": "博客",
+    "contact": "联系我们",
+    "bookATour": "预约参观",
+    "homeAria": "Annabel's Early Years 首页",
+    "primaryAria": "主导航",
+    "mobileAria": "移动端导航",
+    "openMenu": "打开导航菜单",
+    "closeMenu": "关闭导航菜单"
+  },
+  "PhotoPrivacy": {
+    "title": "网站照片与您的隐私",
+    "purpose": "Annabel’s Early Years 使用照片和视频，向家庭介绍校园生活、学习活动和学校各项活动。",
+    "publication": "当照片中有您的孩子时",
+    "permission": "同意在公开网站发布照片与同意在校内向家庭分享照片，是两个独立的选择。您可以拒绝公开使用，这不会影响孩子的学位。",
+    "audience": "世界各地的任何人都可以查看和复制公开照片。我们通过网站和图片托管服务商提供这些内容。仅在符合所述目的且学校仍有授权或其他适用的合法依据时，照片才应保留在网站上。",
+    "requests": "咨询照片或申请移除",
+    "withdrawal": "您可以随时撤回同意。请提供网页链接及照片的简短描述，以便我们查找。首次联系时无需提交身份证件。",
+    "contact": "您可以通过电子邮件、电话或邮寄方式联系 Annabel’s Early Years。如果需要核实您代表孩子提出请求的资格，我们会私下与您联系。",
+    "rights": "您也可以申请查阅或更正您或孩子的个人数据，并在适用情况下要求删除、限制处理或提出异议。您可以向泰国个人数据保护委员会投诉。如果适用 GDPR，您也可以向当地数据保护机构投诉。"
+  },
+  "Footer": {
+    "invite": "每一段伟大的旅程，都始于一座小小的花园。",
+    "bookATour": "预约参观",
+    "calendar": "活动日历",
+    "description": "位于曼谷伊卡迈的温馨自然国际幼儿园，招收 1–6 岁儿童。",
+    "explore": "浏览",
+    "hello": "欢迎前来拜访",
+    "address": "19 Ekamai Soi 10, Sukhumvit 63 Road, Phrakhanong Nua, Wattana, Bangkok 10110",
+    "openInMaps": "在 Google 地图中打开",
+    "copyright": "© {year} Annabel's Early Years",
+    "tagline": "自 2002 年起，与孩子共同成长",
+    "socialAria": "社交媒体",
+    "facebookAria": "Annabel's Early Years 的 Facebook",
+    "instagramAria": "Annabel's Early Years 的 Instagram",
+    "footerNavAria": "页脚导航",
+    "playgroups": "亲子游戏小组",
+    "careers": "加入我们"
+  },
+  "HomePage": {
+    "hero": {
+      "eyebrow": "国际幼儿园 · 曼谷伊卡迈 · 1–6 岁",
+      "title": "给童年<em>成长的空间。</em>",
+      "lede": "Annabel's 是一个亲近自然的幼儿教育社区，坐落在伊卡迈绿树成荫的一隅。自 2002 年以来，孩子们在这里以最适合孩子的方式学习——通过游戏、情感联结和户外时光。",
+      "bookATour": "预约参观",
+      "ourPhilosophy": "我们的理念"
+    },
+    "mediaNote": "伊卡迈 10 巷的花园",
+    "rhythm": {
+      "eyebrow": "一天的节奏",
+      "title": "从容不迫，<em>却很充实。</em>",
+      "body": "没有两天是完全一样的，但每一天都保持着温和的节奏——有时间挖土、搭建、提问，也有时间休息。",
+      "note": "时间会随着季节和每一天的节奏温和地调整。",
+      "programsAria": "选择班级，查看他们的一天"
+    },
+    "approach": {
+      "eyebrow": "我们的方法",
+      "title": "游戏是<em>童年的工作。</em>",
+      "body": "我们将英国早期基础阶段教育体系（EYFS）与瑞吉欧（Reggio Emilia）启发的教学方法相结合：既有扎实的发展基础，也深深尊重孩子是有能力、充满好奇心的个体。我们的老师细心观察、认真倾听，并把听到的记录下来。",
+      "quote": "你看——雨把花园变成绿色的味道了。",
+      "quoteCaption": "在雨树下听到的话，3 岁",
+      "exploreLink": "了解我们的理念",
+      "imageAlt": "一位老师陪伴孩子在 Annabel's 的户外游戏厨房玩耍",
+      "imageCaption": "在日常游戏中学习"
+    },
+    "pillars": {
+      "eyebrow": "为什么选择 Annabel's",
+      "title": "让孩子终身<em>热爱学习</em>的根基。",
+      "items": [
+        {
+          "note": "我们的教学方式",
+          "title": "游戏引领学习",
+          "copy": "以英国 EYFS 为基础，融入瑞吉欧教育原则——想法源于孩子自己的提问，每一次发现都有意义。"
+        },
+        {
+          "note": "孩子的感受",
+          "title": "被了解，被珍视",
+          "copy": "温暖而经验丰富的老师建立起信任的关系，让每个孩子来到这里都能被看见、被倾听，并自由地探索。"
+        },
+        {
+          "note": "学习发生的地方",
+          "title": "花园就是我们的教室",
+          "copy": "伊卡迈中心的一片绿色净土——泥巴厨房、攀爬原木和遮荫大树，为运动、想象和惊奇而生。"
+        }
+      ]
+    },
+    "accreditation": {
+      "eyebrow": "国际认可",
+      "title": "幼儿保育的<em>最高标准。</em>",
+      "body": "Annabel's 荣获英国全国日托协会（NDNA）Quality Counts 白金奖——这是对我们在学习、儿童保护、领导力与照护方面卓越表现的独立认可。",
+      "listAria": "其他认证",
+      "aboutLink": "了解我们的认证",
+      "items": [
+        {
+          "name": "ISAT",
+          "description": "泰国国际学校协会（ISAT）成员"
+        },
+        {
+          "name": "ONESQA",
+          "description": "获泰国国家教育标准与质量评估办公室（ONESQA）认可"
+        }
+      ]
+    },
+    "families": {
+      "eyebrow": "来自我们的家庭",
+      "title": "记在心里，<em>也讲给朋友听。</em>",
+      "items": [
+        {
+          "quote": "女儿每天早上都是跑着进园门的——她觉得这座花园是她自己的。",
+          "source": "3 岁孩子的家长"
+        },
+        {
+          "quote": "老师们两周之内就了解了儿子的全部性格。",
+          "source": "2 岁孩子的爸爸"
+        },
+        {
+          "quote": "我们为绿地而来，为这里的人而留下。",
+          "source": "两位 Annabel's 毕业生的妈妈"
+        },
+        {
+          "quote": "每次接孩子，都会听到一个关于新发现的故事。",
+          "source": "4 岁孩子的家长"
+        },
+        {
+          "quote": "从第一次参观起，就有家的感觉。",
+          "source": "1 岁孩子的妈妈"
+        }
+      ]
+    },
+    "cta": {
+      "eyebrow": "欢迎前来拜访",
+      "title": "来看一个清晨<em>徐徐展开。</em>",
+      "body": "走进我们的花园，认识我们的老师，看看 Annabel's 是否是适合您家庭的起点。",
+      "button": "预约参观"
+    }
+  },
+  "PhilosophyPage": {
+    "metadata": {
+      "title": "教育理念 | Annabel's Early Years",
+      "description": "了解 Annabel's 在曼谷以游戏为主导、以关系为中心的幼儿教育理念。"
+    },
+    "head": {
+      "eyebrow": "我们的理念",
+      "quote": "蜗牛为什么要背着它们的房子呀？",
+      "quoteCaption": "周三上午 9:40，在泥巴厨房提出的问题",
+      "lede": "我们认真对待这样的问题。在 Annabel's，孩子的好奇心不是学习路上的岔路——它就是课程本身，而我们的职责，是给它足够的空间。"
+    },
+    "traditions": {
+      "eyebrow": "孩子如何学习",
+      "title": "两种传统，<em>一种方法。</em>",
+      "body1": "英国早期基础阶段教育体系（EYFS）为我们的每一天提供了坚实的发展主线——为 1 至 6 岁的孩子在沟通、运动、思维和身心健康方面设定清晰的目标。",
+      "body2": "瑞吉欧启发的教学实践决定了我们如何到达那里。孩子是自己学习中有能力、充满好奇心的参与者。我们的老师细致观察、用心倾听，搭建能延展每个孩子思考的经历，而不催促过程。",
+      "imageAlt": "三个孩子通过光影探索动物模型",
+      "imageCaption": "探索光与影"
+    },
+    "principles": {
+      "eyebrow": "指引我们的原则",
+      "title": "用心、有目标地学习，并拥有<em>成长的空间。</em>",
+      "items": [
+        {
+          "note": "原则一",
+          "title": "好奇心引路",
+          "copy": "当想法源于孩子自己的问题、兴趣和发现时，学习才会深入——所以我们跟随孩子的脚步，并有意识地加以延展。"
+        },
+        {
+          "note": "原则二",
+          "title": "关系承载学习",
+          "copy": "温暖、可信赖的关系给予每个孩子探索、表达和归属的信心。没有这些，我们所做的一切都无从谈起。"
+        },
+        {
+          "note": "原则三",
+          "title": "自然是一位老师",
+          "copy": "我们的花园邀请孩子运动、惊叹、审慎地冒险、照料生命——这些课程是任何练习册都无法给予的。"
+        }
+      ]
+    },
+    "fieldNotes": {
+      "eyebrow": "学习记录",
+      "title": "我们倾听、观察，并<em>记录下来。</em>",
+      "body": "我们的老师坚持写观察笔记——记录每天的问题、猜想和小小的胜利。它们决定我们接下来的计划，也会成为家庭珍藏的成长记录。",
+      "items": [
+        {
+          "quote": "如果我给石头浇水，它会长大吗？",
+          "caption": "种植区，9:20——随后是持续一周的实验"
+        },
+        {
+          "quote": "蚂蚁们要去上班了，就像爸爸一样。",
+          "caption": "树荫下，10:05——我们一起画出了蚂蚁的路线图"
+        },
+        {
+          "quote": "我的塔需要一扇门，这样风才能来做客。",
+          "caption": "积木角，14:10——工程学，还有待客之道"
+        }
+      ]
+    },
+    "cta": {
+      "eyebrow": "亲眼来看看",
+      "title": "来体验 <em>Annabel's 的一天。</em>",
+      "body": "理解我们的方法，最好的方式就是亲眼见证——欢迎参加我们的清晨参观。",
+      "button": "预约参观"
+    }
+  },
+  "AccreditationPage": {
+    "metadata": {
+      "title": "资质认证 | Annabel's Early Years",
+      "description": "了解 Annabel's 的 Quality Counts 白金认证、ISAT 会员资格、ONESQA 认可，以及我们对卓越幼儿保育的承诺。"
+    },
+    "head": {
+      "eyebrow": "资质认证",
+      "title": "看得见的<em>标准。</em>",
+      "lede": "来访时，温暖很容易感受到。而认证则证明这份温暖同样有严谨作后盾——由第三方审核那些塑造 Annabel's 生活每个环节的标准。"
+    },
+    "award": {
+      "eyebrow": "最高标准",
+      "title": "品质文化，体现在<em>每一天的实践中。</em>",
+      "body1": "Annabel's 通过英国全国日托协会（NDNA）的 Quality Counts 项目获得白金认证——该项目的最高等级。这一奖项体现了全园对孩子学习、身心健康、安全与照护的共同承诺。",
+      "body2": "对家庭而言，这是一份宝贵的外部保证：我们的政策、环境、领导力和教学实践，都经过严格的幼儿教育框架审核。"
+    },
+    "standards": {
+      "eyebrow": "它代表什么",
+      "title": "看得见、感受得到、<em>并且持之以恒</em>的品质。",
+      "items": [
+        "有目标、以儿童为中心的学习",
+        "安全且行之有效的儿童保护实践",
+        "坚实的领导力与反思式改进",
+        "始终如一的照护与家园合作"
+      ],
+      "assurance": "我们的承诺不止于一个奖项。我们持续审视、反思和改进，让孩子们获得最坚实的人生起点。"
+    },
+    "memberships": {
+      "eyebrow": "会员资格与认可",
+      "title": "泰国<em>国际学校大家庭</em>的一员。",
+      "listAria": "会员资格与认可",
+      "imageAlt": "孩子们在 Annabel's 绿意盎然的花园里一起运动和玩耍",
+      "imageCaption": "关爱、好奇与自信",
+      "items": [
+        {
+          "name": "ISAT",
+          "description": "泰国国际学校协会（ISAT）成员。"
+        },
+        {
+          "name": "ONESQA",
+          "description": "获泰国国家教育标准与质量评估办公室（ONESQA）认可。"
+        }
+      ]
+    },
+    "cta": {
+      "eyebrow": "欢迎参观 Annabel's",
+      "title": "来看看我们的标准<em>如何融入生活。</em>",
+      "body": "证书只讲述了故事的一部分，花园里的一个清晨会告诉您剩下的一切。",
+      "button": "安排参观"
+    }
+  },
+  "BlogPage": {
+    "metadata": {
+      "title": "博客 | Annabel's Early Years",
+      "description": "Annabel's Early Years 教师团队关于幼儿成长的记录——关于游戏、语言、园地，以及孩子如何适应新环境。"
+    },
+    "head": {
+      "eyebrow": "博客",
+      "title": "来自<em>园地的记录。</em>",
+      "lede": "由我们的教师与管理团队执笔——记录我们观察到的、正在阅读的，以及这里每一天何以如此安排。"
+    },
+    "featured": {
+      "eyebrow": "最新"
+    },
+    "all": {
+      "eyebrow": "更多文章",
+      "title": "我们写下的<em>全部内容。</em>"
+    },
+    "readStory": "阅读全文",
+    "readingTime": "阅读约 {minutes} 分钟",
+    "empty": {
+      "eyebrow": "敬请期待",
+      "title": "新的文章即将发布。",
+      "body": "我们正在准备第一批文章。在此期间，如有任何疑问，欢迎直接与我们联系。",
+      "link": "联系我们"
+    },
+    "cta": {
+      "eyebrow": "亲眼来看看",
+      "title": "文字所能传达的<em>终究有限。</em>",
+      "body": "理解我们的最好方式，是亲眼看看一个清晨如何展开。欢迎参加参观。",
+      "button": "预约参观"
+    }
+  },
+  "CalendarPage": {
+    "metadata": {
+      "title": "学校活动日历 | Annabel's Early Years",
+      "description": "Annabel's Early Years 与 Annabel's Nursery 2026-2027 学年的课程开放日、节庆、运动会与毕业典礼等活动安排，并可下载打印版日历。"
+    },
+    "head": {
+      "eyebrow": "学校活动",
+      "title": "一年里那些<em>值得记住的小日子。</em>",
+      "lede": "Annabel's Early Years 与 Annabel's Nursery 的课程开放日、节庆与庆祝活动——都整理在这里，方便您与我们一同安排这一年。"
+    },
+    "download": {
+      "button": "下载活动日历",
+      "schoolButton": "下载校历",
+      "hint": "活动日历与校历均为单页 PDF。"
+    },
+    "year": {
+      "eyebrow": "{year} 学年",
+      "title": "一整年，<em>逐月呈现。</em>",
+      "body": "活动按所属园所排列。若某个上午专为某个班级安排，我们会标明班级名称——未标明的，则全校皆可参加。",
+      "upNext": "即将到来",
+      "confirmed": "所列日期均已确认。"
+    },
+    "ranges": {
+      "range1": "2026年9月 — 2027年1月",
+      "range2": "2027年2月 — 7月"
+    },
+    "printable": {
+      "eyebrow": "贴在冰箱门上",
+      "title": "整个学年，<em>尽在一页。</em>",
+      "body": "打印版收录了本页的全部日期。可以存到手机里，也可以打印出来，贴在全家人每天都会经过的地方。",
+      "cardAria": "下载 2026-2027 学年学校活动日历打印版",
+      "fileName": "学校活动 2026-2027",
+      "fileMeta": "PDF · A4 横向 · 1 页"
+    },
+    "cta": {
+      "eyebrow": "欢迎亲自来看看",
+      "title": "了解一所学校最好的方式，<em>是在平常的日子里来一趟。</em>",
+      "body": "挑一个工作日的上午来访，看看花园、教室，以及正在专注探索的孩子们。",
+      "button": "预约参观"
+    },
+    "events": {
+      "k2CurriculumMorning": {
+        "title": "K2 课程开放日"
+      },
+      "k1CurriculumMorning": {
+        "title": "K1 课程开放日"
+      },
+      "y1CurriculumMorning": {
+        "title": "Y1 课程开放日"
+      },
+      "preNurseryCurriculumMorning": {
+        "title": "Pre-Nursery（Bluebells）课程开放日"
+      },
+      "nurseryCurriculumMorningOct": {
+        "title": "Nursery（Marigolds 与 Buttercups）课程开放日"
+      },
+      "internationalDay": {
+        "title": "国际日",
+        "note": "共庆多元文化，共结新友谊"
+      },
+      "foodTastingVegetarian": {
+        "title": "学校餐食试吃日 — 素食"
+      },
+      "foodTastingNonVegetarian": {
+        "title": "学校餐食试吃日 — 非素食"
+      },
+      "transitionToY1Workshop": {
+        "title": "工作坊 — 升读 Y1 说明会",
+        "note": "面向 K1 与 K2 家长"
+      },
+      "halloweenDay": {
+        "title": "万圣节",
+        "note": "小小南瓜，大大笑容"
+      },
+      "nurserySportsDay": {
+        "title": "Annabel's Nursery 运动会"
+      },
+      "earlyYearsSportsDay": {
+        "title": "Annabel's Early Years 运动会"
+      },
+      "loyKrathong": {
+        "title": "水灯节",
+        "note": "小小水灯，大大心愿 · Len Duay Khan 共玩时光"
+      },
+      "earlyYearsChristmasShow": {
+        "title": "Annabel's Early Years 圣诞汇演"
+      },
+      "nurseryChristmasShow": {
+        "title": "Annabel's Nursery 圣诞汇演"
+      },
+      "nurseryCurriculumMorningJan": {
+        "title": "Nursery 课程开放日"
+      },
+      "lunarNewYear": {
+        "title": "农历新年"
+      },
+      "schoolPhotoNursery": {
+        "title": "U Smile 学生摄影（Annabel's Nursery）"
+      },
+      "schoolPhotoEarlyYears": {
+        "title": "U Smile 学生摄影（Annabel's Early Years）"
+      },
+      "artWeekNursery": {
+        "title": "Nursery 艺术周"
+      },
+      "artWeekEarlyYears": {
+        "title": "Early Years 艺术周"
+      },
+      "bookWeekNursery": {
+        "title": "阅读周",
+        "note": "Nursery 语言与沟通周"
+      },
+      "bookWeekEarlyYears": {
+        "title": "阅读周",
+        "note": "Early Years 语言与沟通周"
+      },
+      "stayAndPlayPreNursery": {
+        "title": "亲子共玩上午 — Pre-Nursery（Bluebells）"
+      },
+      "stayAndPlayNursery": {
+        "title": "亲子共玩上午 — Nursery（Marigolds 与 Buttercups）"
+      },
+      "songkranFestival": {
+        "title": "宋干节（泼水节）"
+      },
+      "splashDay": {
+        "title": "泼水日",
+        "note": "带着笑容迎接宋干节"
+      },
+      "nurseryCurriculumMorningApr": {
+        "title": "Nursery 课程开放日"
+      },
+      "learningJourneyK1": {
+        "title": "亲子共玩 — 学习历程上午，K1"
+      },
+      "learningJourneyK2": {
+        "title": "亲子共玩 — 学习历程上午，K2"
+      },
+      "learningJourneyY1": {
+        "title": "亲子共玩 — 学习历程上午，Y1"
+      },
+      "schoolAssembly": {
+        "title": "全校集会",
+        "note": "仅限 Early Years"
+      },
+      "k2Graduation": {
+        "title": "K2 毕业典礼"
+      },
+      "summerSchool": {
+        "title": "暑期学校"
+      }
+    }
+  },
+  "ContactPage": {
+    "metadata": {
+      "title": "联系我们 | Annabel's Early Years",
+      "description": "通过电子邮件、电话或留言，联系位于曼谷伊卡迈的 Annabel's Early Years。"
+    },
+    "head": {
+      "eyebrow": "联系我们",
+      "title": "我们期待<em>听到您的声音。</em>",
+      "lede": "无论您正在考虑 Annabel's，还是已经是我们社区的一员，我们的团队都随时为您服务。"
+    },
+    "aside": {
+      "eyebrow": "欢迎前来拜访",
+      "title": "在伊卡迈的中心找到我们。",
+      "emailLabel": "电子邮件",
+      "telephoneLabel": "电话",
+      "addressLabel": "地址",
+      "address": "19 Ekamai Soi 10, Sukhumvit 63 Road, Phrakhanong Nua, Wattana, Bangkok 10110",
+      "imageAlt": "老师和孩子一起探索投影光线"
+    },
+    "form": {
+      "title": "给我们留言",
+      "body": "填写表单，我们的团队将随时为您提供帮助。"
+    },
+    "map": {
+      "eyebrow": "我们的位置",
+      "title": "<em>曼谷市中心</em>的绿色净土。",
+      "iframeTitle": "显示 Annabel's Early Years 位置的 Google 地图"
+    }
+  },
+  "TourPage": {
+    "metadata": {
+      "title": "预约参观 | Annabel's Early Years",
+      "description": "预约到访位于曼谷伊卡迈的 Annabel's Early Years 校园，进行一对一参观。"
+    },
+    "head": {
+      "eyebrow": "预约参观",
+      "title": "来<em>认识我们吧。</em>",
+      "lede": "漫步花园，看看创意工坊，与将要照顾您孩子的老师们聊一聊。清晨是我们最忙碌、也最真实的时刻。"
+    },
+    "aside": {
+      "eyebrow": "您的到访",
+      "title": "为您专属介绍 Annabel's。",
+      "body": "参观从容不迫，每次只接待一个家庭——聊聊您的孩子，了解我们的方法，实地看看我们的教室和花园。",
+      "detailWeekdays": "工作日预约",
+      "detailDuration": "全程约 45 分钟",
+      "detailAddress": "曼谷伊卡迈 10 巷 19 号",
+      "imageAlt": "幼儿在户外通过全身绘画探索色彩",
+      "imageCaption": "花园里的创意探索"
+    },
+    "form": {
+      "title": "申请参观",
+      "body": "请简单介绍您的家庭情况和方便到访的时间。"
+    }
+  },
+  "InquiryForm": {
+    "yourName": "您的姓名",
+    "emailAddress": "电子邮箱",
+    "telephone": "电话",
+    "childAge": "孩子的年龄",
+    "preferredDate": "期望日期",
+    "preferredTime": "期望时间段",
+    "selectATime": "请选择时间段",
+    "timeMorning": "上午",
+    "timeAfternoon": "下午",
+    "howCanWeHelp": "我们能帮您什么？",
+    "enquiryGeneral": "一般咨询",
+    "enquiryAdmissions": "入学咨询",
+    "enquirySchoolTour": "参观学校",
+    "enquiryCurrentFamilies": "在读家庭",
+    "anythingWeShouldKnow": "还有什么想告诉我们的吗？",
+    "yourMessage": "您的留言",
+    "submitTour": "申请参观",
+    "submitContact": "发送留言",
+    "submitting": "发送中…",
+    "successTour": "谢谢您！参观申请已发送给我们的团队，确认邮件也已发往您的邮箱。",
+    "successContact": "谢谢您！留言已发送给我们的团队，确认邮件也已发往您的邮箱。",
+    "error": "留言发送失败，请检查您填写的信息后重试。",
+    "note": "您的信息将安全地发送给 Annabel's 团队。"
+  },
+  "PlaygroupsPage": {
+    "metadata": {
+      "title": "亲子游戏小组 | Annabel's Early Years",
+      "description": "Annabel's每周六在曼谷Ekkamai举办游戏小组，适合6个月至3岁的孩子。上午9:30至11:30，每次600泰铢，另有兄弟姐妹及BAMBI会员优惠。"
+    },
+    "head": {
+      "eyebrow": "Annabel's的周六早晨",
+      "title": "亲子游戏小组",
+      "lede": "留一点时间玩耍，留一点空间成长。欢迎6个月至3岁的孩子参加我们每周六的游戏小组。",
+      "subtitle": "小小的时光。<em>大大的发现。</em>",
+      "joinButton": "相约周六",
+      "galleryButton": "看看游戏时光"
+    },
+    "details": {
+      "eyebrow": "您的周六早晨",
+      "title": "安排您的到访",
+      "day": {
+        "label": "日期",
+        "value": "周六",
+        "note": "每周举办"
+      },
+      "time": {
+        "label": "时间",
+        "value": "上午9:30至11:30",
+        "note": "两小时的上午时光"
+      },
+      "ages": {
+        "label": "年龄",
+        "value": "6个月至3岁",
+        "note": "为小小探索者准备"
+      }
+    },
+    "fees": {
+      "eyebrow": "每次费用",
+      "title": "一起来玩吧",
+      "body": "所有价格均以泰铢计，按次收费。",
+      "standard": {
+        "label": "标准费用",
+        "price": "600泰铢"
+      },
+      "firstChild": {
+        "label": "兄弟姐妹 · 第1个孩子",
+        "price": "600泰铢"
+      },
+      "secondChild": {
+        "label": "兄弟姐妹 · 第2个孩子",
+        "price": "400泰铢"
+      },
+      "bambi": {
+        "label": "BAMBI会员",
+        "price": "400泰铢"
+      }
+    },
+    "contact": {
+      "eyebrow": "联系我们",
+      "title": "周六见",
+      "body": "如需了解参加游戏小组的更多信息，请联系我们。",
+      "emailLabel": "电子邮件",
+      "phoneLabel": "电话",
+      "addressLabel": "地址",
+      "button": "咨询游戏小组"
+    },
+    "gallery": {
+      "eyebrow": "游戏时光的一瞥",
+      "title": "小小的手。<em>充满惊喜的世界。</em>",
+      "body": "小手指间的沙子，缤纷的色彩，还有等待发现的新事物。这些是Annabel’s游戏小组中的一些美好瞬间。",
+      "note": "自由探索的空间。\n尽享童年的时光。"
+    },
+    "photos": {
+      "garden": {
+        "alt": "孩子们和大人在花园里与老师一起参加游戏小组",
+        "caption": "一起分享周六的早晨"
+      },
+      "kitchen": {
+        "alt": "孩子在户外泥巴厨房里探索锅碗瓢盆"
+      },
+      "sand": {
+        "alt": "孩子和大人在沙坑里玩玩具卡车",
+        "caption": "小车轮的大冒险"
+      },
+      "painting": {
+        "alt": "幼儿在户外用双手探索彩色颜料",
+        "caption": "一点点凌乱，满满的发现。"
+      },
+      "smallWorld": {
+        "alt": "老师和孩子在沙坑里玩恐龙玩具",
+        "caption": "等待想象的故事"
+      },
+      "tray": {
+        "alt": "孩子在感官游戏托盘里推动玩具车",
+        "caption": "跟随自己的好奇心"
+      },
+      "sensory": {
+        "alt": "孩子在感官游戏室探索发光的气泡管",
+        "caption": "安静的惊喜时刻"
+      }
+    }
+  },
+  "CareersPage": {
+    "metadata": {
+      "title": "加入我们 | Annabel’s Early Years",
+      "description": "想在曼谷 Annabel’s Early Years 工作吗？请向我们的团队介绍自己并提交简历。"
+    },
+    "head": {
+      "eyebrow": "Annabel’s 招聘",
+      "title": "一起学习，<em>共同成长。</em>",
+      "lede": "与我们一起，让童年充满好奇、联结与发现。我们期待认识同样关爱幼儿的你。"
+    },
+    "aside": {
+      "eyebrow": "我们的社区",
+      "title": "带着关爱，分享好奇。",
+      "body": "在 Annabel’s，学习始于人与人的关系。请告诉我们你的经历和感兴趣的职位。如有合适的机会，我们会与你联系。",
+      "valuePlay": "亲近自然，在游戏中学习",
+      "valueCare": "温暖、细心的幼儿教育社区",
+      "imageAlt": "Annabel’s 的老师和孩子们一起探索沙坑"
+    },
+    "form": {
+      "title": "介绍一下自己",
+      "body": "请简单介绍自己并附上简历。未标注“选填”的项目均为必填。",
+      "name": "姓名",
+      "email": "电子邮箱",
+      "telephone": "电话号码（选填）",
+      "position": "感兴趣的职位",
+      "message": "自我介绍（选填）",
+      "resume": "简历 / CV",
+      "resumeHelp": "支持 PDF、DOC 或 DOCX，最大 3 MB。简历将以电子邮件附件直接发送给我们的团队。",
+      "consent": "我同意 Annabel’s 将我提交的信息和简历用于审核申请，以及就招聘事宜与我联系。",
+      "submit": "提交申请",
+      "submitting": "正在提交…",
+      "note": "申请将发送给学校团队。如有合适的机会，我们会与你联系。",
+      "successTitle": "感谢你的自我介绍。",
+      "success": "团队已收到你的申请和简历。确认邮件已发送，请同时查看垃圾邮件文件夹。",
+      "successNoEmail": "团队已收到申请和简历，但未能发送确认邮件。你无需再次申请。如需查询，请联系 annabels@annabels.ac.th。",
+      "errors": {
+        "invalid": "无法读取申请，请重试。",
+        "required": "请填写必填项目，并同意将信息用于招聘。",
+        "fileRequired": "请附上简历。",
+        "fileSize": "简历大小不得超过 3 MB。",
+        "fileType": "请上传有效的 PDF、DOC 或 DOCX 格式简历。",
+        "unavailable": "申请系统暂时不可用。请稍后重试，或联系 annabels@annabels.ac.th。",
+        "send": "无法发送申请。填写的信息已保留，请重试，或联系 annabels@annabels.ac.th。"
+      }
+    }
+  },
+  "FunRun": {
+    "meta": "一月欢乐跑报名 | Annabel’s Early Years",
+    "title": "安娜贝尔欢乐跑",
+    "intro": "欢迎参加一月欢乐跑！您可以单独报名，也可以和家人朋友一起组团参加。",
+    "paymentHelp": "如有付款或活动方面的问题，请联系学校。",
+    "scanToPay": "扫描 PromptPay 二维码，按上方显示的总金额向 Annabels Early Years 付款。点击二维码可查看原图。",
+    "openPaymentQr": "打开 Annabels Early Years 的 PromptPay 二维码原图",
+    "register": "报名参加",
+    "instructions": "请为每位跑者选择年龄组。如果组内有年满6岁的跑者，请为全组上传一份付款凭证。",
+    "runner": "跑者 {n}",
+    "name": "姓名",
+    "ageGroup": "年龄组",
+    "selectAgeGroup": "请选择年龄组",
+    "ageGroups": {
+      "under6": "未满6岁",
+      "age6To12": "6–12岁",
+      "age13To17": "13–17岁",
+      "adult": "18岁及以上"
+    },
+    "removeRunner": "移除跑者 {n}",
+    "remove": "移除",
+    "email": "联系邮箱",
+    "add": "添加一位跑者",
+    "receipt": "付款凭证",
+    "receiptHelp": "请上传一份 JPG、PNG 或 PDF 文件，大小不超过 3 MB。",
+    "consent": "我已获授权提交所有跑者的资料，并同意学校将这些资料用于管理报名及核对付款。",
+    "submit": "提交报名",
+    "sending": "正在提交…",
+    "receiptError": "请选择一份不超过 3 MB 的 JPG、PNG 或 PDF 付款凭证。",
+    "invalid": "请检查邮箱及每位跑者的姓名和年龄组，并勾选同意框。",
+    "retry": "暂时无法确认报名是否成功。请使用相同的资料和付款凭证重试。",
+    "success": "已收到报名",
+    "review": "感谢参与。学校将核对您的付款凭证。",
+    "reference": "报名编号",
+    "emailed": "我们已向您的联系邮箱发送确认邮件。",
+    "saveReference": "确认邮件未能发出，请保存您的报名编号。",
+    "free": "未满6岁的跑者可免费参加。",
+    "freeSuccess": "未满6岁的跑者可免费参加，无需付款或提交付款凭证。",
+    "schedule": "2027年1月16日（星期六）上午7时至10时",
+    "fee": "年满6岁的跑者每位 {amount, number} 泰铢。",
+    "total": "报名费合计 · {amount, number} 泰铢"
+  }
+}

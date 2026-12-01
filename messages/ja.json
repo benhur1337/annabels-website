@@ -1,0 +1,717 @@
+{
+  "Metadata": {
+    "title": "Annabel's Early Years | バンコクのインターナショナル幼稚園",
+    "description": "バンコク・エカマイにある、自然とふれあう温かなインターナショナル幼稚園。1〜6歳のお子さまが対象です。"
+  },
+  "LocaleSwitcher": {
+    "label": "言語を変更"
+  },
+  "Navigation": {
+    "funRun": "ファンラン",
+    "home": "ホーム",
+    "philosophy": "教育理念",
+    "accreditation": "認定・認証",
+    "playgroups": "プレイグループ",
+    "blog": "ブログ",
+    "contact": "お問い合わせ",
+    "bookATour": "見学を予約",
+    "homeAria": "Annabel's Early Years ホーム",
+    "primaryAria": "メインナビゲーション",
+    "mobileAria": "モバイルナビゲーション",
+    "openMenu": "メニューを開く",
+    "closeMenu": "メニューを閉じる"
+  },
+  "PhotoPrivacy": {
+    "title": "ウェブサイトの写真とプライバシー",
+    "purpose": "Annabel’s Early Years は、園での暮らしや学び、行事の様子を各ご家庭に伝えるため、写真や動画を使用します。",
+    "publication": "お子さまが写真に写っている場合",
+    "permission": "公開ウェブサイトへの掲載と、園内でのご家庭向けの写真共有は、それぞれ別にお選びいただけます。一般公開をお断りいただいても、お子さまの在籍に影響はありません。",
+    "audience": "公開された写真は世界中の誰もが閲覧、複製できます。配信にはウェブサイトや画像のホスティング事業者を利用します。掲載は、明示した目的に必要で、ご同意または適用されるその他の法的根拠がある期間に限るべきものです。",
+    "requests": "写真についてのお問い合わせ・削除のご依頼",
+    "withdrawal": "同意はいつでも撤回できます。掲載ページのリンクと写真の簡単な説明をお送りください。最初のご連絡に本人確認書類を添付する必要はありません。",
+    "contact": "メール、電話または郵便で Annabel’s Early Years へご連絡ください。お子さまの代理でお手続きいただけるか確認が必要な場合は、個別にご連絡します。",
+    "rights": "ご自身またはお子さまのデータの開示・訂正のほか、適用条件に応じて消去、利用制限、異議申立ても請求できます。タイの個人情報保護委員会、または GDPR が適用される場合はお住まいの地域のデータ保護当局に苦情を申し立てることができます。"
+  },
+  "Footer": {
+    "invite": "大きな旅は、小さな庭から始まります。",
+    "bookATour": "見学を予約",
+    "calendar": "行事カレンダー",
+    "description": "バンコク・エカマイにある、自然とふれあう温かなインターナショナル幼稚園。1〜6歳のお子さまが対象です。",
+    "explore": "サイトマップ",
+    "hello": "ぜひ遊びにいらしてください",
+    "address": "19 Ekamai Soi 10, Sukhumvit 63 Road, Phrakhanong Nua, Wattana, Bangkok 10110",
+    "openInMaps": "Google マップで開く",
+    "copyright": "© {year} Annabel's Early Years",
+    "tagline": "2002年から、共に育んでいます",
+    "socialAria": "ソーシャルメディア",
+    "facebookAria": "Annabel's Early Years の Facebook",
+    "instagramAria": "Annabel's Early Years の Instagram",
+    "footerNavAria": "フッターナビゲーション",
+    "playgroups": "プレイグループ",
+    "careers": "採用情報"
+  },
+  "HomePage": {
+    "hero": {
+      "eyebrow": "インターナショナル幼稚園 · バンコク・エカマイ · 1〜6歳",
+      "title": "子ども時代に、<em>のびのび育つ場所を。</em>",
+      "lede": "Annabel's は、エカマイの緑豊かな一角にある、自然とつながる幼児教育コミュニティです。2002年の開園以来、子どもたちは遊び、人とのつながり、そして戸外での時間を通して — 子どもが最もよく学ぶかたちで学んできました。",
+      "bookATour": "見学を予約",
+      "ourPhilosophy": "私たちの教育理念"
+    },
+    "mediaNote": "エカマイ・ソイ10の園庭",
+    "rhythm": {
+      "eyebrow": "一日のリズム",
+      "title": "ゆったりと、<em>満ちたりた一日。</em>",
+      "body": "同じ日は二つとありませんが、どの日にもやさしいリズムがあります — 土を掘り、組み立て、問いかけ、そして休む時間。",
+      "note": "時間は季節と、その日の流れに合わせてゆるやかに変わります。",
+      "programsAria": "クラスを選んで一日の流れをご覧ください"
+    },
+    "approach": {
+      "eyebrow": "私たちのアプローチ",
+      "title": "遊びは<em>子ども時代の仕事。</em>",
+      "body": "私たちは英国の幼児教育カリキュラム（EYFS）とレッジョ・エミリアに着想を得たアプローチを組み合わせています。確かな発達の土台と、有能で好奇心にあふれた一人の人としての子どもへの深い敬意。保育者は注意深く見守り、耳を傾け、聞こえてきたことを書き留めます。",
+      "quote": "見て — 雨がお庭をみどりの匂いにしたよ。",
+      "quoteCaption": "レインツリーの下で聞こえた言葉、3歳",
+      "exploreLink": "教育理念を詳しく見る",
+      "imageAlt": "Annabel's の屋外ままごとキッチンで子どもと遊ぶ保育者",
+      "imageCaption": "日々の遊びから学ぶ"
+    },
+    "pillars": {
+      "eyebrow": "Annabel's が選ばれる理由",
+      "title": "生涯にわたる<em>学びを愛する心</em>の根っこ。",
+      "items": [
+        {
+          "note": "教え方",
+          "title": "遊びが導く学び",
+          "copy": "英国EYFSを土台に、レッジョ・エミリアの原則で豊かに。アイデアは子ども自身の問いから始まり、すべての発見に意味があります。"
+        },
+        {
+          "note": "感じられること",
+          "title": "知られていて、大切にされている",
+          "copy": "温かく経験豊かな保育者が信頼関係を築くので、どの子も、自分が認められ、声を聴いてもらえ、自由に探究できる場所へ登園します。"
+        },
+        {
+          "note": "学びの場所",
+          "title": "園庭が私たちの教室",
+          "copy": "エカマイの中心にある緑のサンクチュアリ — 泥んこキッチン、よじ登る丸太、木陰。からだを動かし、想像し、驚くために作られた場所です。"
+        }
+      ]
+    },
+    "accreditation": {
+      "eyebrow": "国際的な認証",
+      "title": "幼児保育における<em>最高水準。</em>",
+      "body": "Annabel's は英国 National Day Nurseries Association の Quality Counts プラチナ認証を取得しています。学び、子どもの安全、リーダーシップ、保育の質すべてにおける卓越性を、第三者が認めたものです。",
+      "listAria": "その他の認定・認証",
+      "aboutLink": "認定・認証について",
+      "items": [
+        {
+          "name": "ISAT",
+          "description": "タイ・インターナショナルスクール協会（ISAT）会員"
+        },
+        {
+          "name": "ONESQA",
+          "description": "タイ国家教育水準・質評価機構（ONESQA）認定"
+        }
+      ]
+    },
+    "families": {
+      "eyebrow": "保護者の声",
+      "title": "心にとどめ、<em>友人にも伝えたくなる。</em>",
+      "items": [
+        {
+          "quote": "娘は毎朝、門を駆け抜けていきます — お庭を自分のものだと思っているんです。",
+          "source": "3歳児の保護者"
+        },
+        {
+          "quote": "先生方は2週間で息子の性格をすっかり理解してくださいました。",
+          "source": "2歳児の父"
+        },
+        {
+          "quote": "緑を求めて来て、人に惹かれてとどまりました。",
+          "source": "Annabel's 卒園児2人の母"
+        },
+        {
+          "quote": "お迎えのたびに、何かを発見したお話を聞かせてくれます。",
+          "source": "4歳児の保護者"
+        },
+        {
+          "quote": "初めて訪れたその日から、家族のように感じました。",
+          "source": "1歳児の母"
+        }
+      ]
+    },
+    "cta": {
+      "eyebrow": "ぜひ遊びにいらしてください",
+      "title": "朝のひとときが<em>ひらいていく様子を。</em>",
+      "body": "園庭を歩き、保育者に会い、Annabel's がご家族にとってふさわしいはじまりの場所かどうか、確かめてください。",
+      "button": "見学を予約する"
+    }
+  },
+  "PhilosophyPage": {
+    "metadata": {
+      "title": "教育理念 | Annabel's Early Years",
+      "description": "遊びと人とのつながりを中心にした、バンコクの Annabel's の幼児教育アプローチをご紹介します。"
+    },
+    "head": {
+      "eyebrow": "私たちの教育理念",
+      "quote": "かたつむりはどうしておうちを背負っているの？",
+      "quoteCaption": "水曜日の9:40、泥んこキッチンでの質問",
+      "lede": "私たちはこうした問いを真剣に受け止めます。Annabel's では、子どもの好奇心は学びの寄り道ではありません — それこそがカリキュラムであり、私たちの仕事はそれに場所を与えることです。"
+    },
+    "traditions": {
+      "eyebrow": "子どもはどう学ぶか",
+      "title": "二つの伝統、<em>一つのアプローチ。</em>",
+      "body1": "英国の幼児教育カリキュラム（EYFS）は、一日一日に確かな発達の背骨を与えます — 1歳から6歳までの、コミュニケーション・運動・思考・ウェルビーイングの明確な目標です。",
+      "body2": "レッジョ・エミリアに着想を得た実践が、そこへの道のりを形づくります。子どもは自らの学びに参加する、有能で好奇心にあふれた存在。保育者は注意深く観察し、耳を傾け、急かすことなく一人ひとりの思考を広げる経験を組み立てます。",
+      "imageAlt": "光と影を通して動物のフィギュアを探究する三人の子ども",
+      "imageCaption": "光と影の探究"
+    },
+    "principles": {
+      "eyebrow": "私たちの指針",
+      "title": "心と目的、そして<em>のびのび育つ場所</em>とともに学ぶ。",
+      "items": [
+        {
+          "note": "原則 一",
+          "title": "好奇心が導く",
+          "copy": "子どもは、自分自身の問い・興味・発見から始まるとき、深く学びます。だから私たちは子どもの先導に従い、意図をもってそれを広げます。"
+        },
+        {
+          "note": "原則 二",
+          "title": "つながりが学びを運ぶ",
+          "copy": "温かく信頼できる関係が、探究し、伝え、居場所を感じる自信をすべての子どもに与えます。これなくして、私たちの営みは何一つ成り立ちません。"
+        },
+        {
+          "note": "原則 三",
+          "title": "自然は先生",
+          "copy": "園庭は、からだを動かすこと、驚くこと、考え抜かれた冒険、生きものへのいたわりを誘います — どんなワークシートにもできない授業です。"
+        }
+      ]
+    },
+    "fieldNotes": {
+      "eyebrow": "ドキュメンテーション",
+      "title": "耳を傾け、見守り、<em>書き留める。</em>",
+      "body": "保育者はフィールドノートをつけています — 毎日の問い、仮説、小さな勝利の記録です。それは次の計画を形づくり、やがてご家族の宝物になります。",
+      "items": [
+        {
+          "quote": "石にお水をあげたら、大きくなる？",
+          "caption": "植え込みの花壇、9:20 — 一週間の実験が続きました"
+        },
+        {
+          "quote": "アリさんたち、パパみたいにお仕事に行くんだよ。",
+          "caption": "木陰の下、10:05 — 一緒にアリの道の地図を作りました"
+        },
+        {
+          "quote": "ぼくのタワーにはドアがいるの。風が遊びに来られるように。",
+          "caption": "積み木コーナー、14:10 — 工学と、おもてなしの心"
+        }
+      ]
+    },
+    "cta": {
+      "eyebrow": "実際にご覧ください",
+      "title": "<em>Annabel's の一日</em>を体験しにいらしてください。",
+      "body": "私たちのアプローチを理解するいちばんの方法は、実際に見ていただくこと — 朝の見学ツアーにぜひご参加ください。",
+      "button": "見学を予約"
+    }
+  },
+  "AccreditationPage": {
+    "metadata": {
+      "title": "認定・認証 | Annabel's Early Years",
+      "description": "Annabel's の Quality Counts プラチナ認証、ISAT 会員資格、ONESQA 認定、そして優れた幼児保育への取り組みについてご紹介します。"
+    },
+    "head": {
+      "eyebrow": "認定・認証",
+      "title": "目に見える<em>水準。</em>",
+      "lede": "温かさは、見学すればすぐに感じられます。認定・認証は、その温かさが厳格さに裏づけられていることを示すもの — Annabel's の暮らしのすみずみを形づくる水準への、第三者による審査です。"
+    },
+    "award": {
+      "eyebrow": "最高水準",
+      "title": "日々の実践に映し出される、<em>質の文化。</em>",
+      "body1": "Annabel's は、英国 National Day Nurseries Association の Quality Counts プログラムでプラチナ認証 — 同プログラムの最高位 — を取得しました。この認証は、子どもの学び、ウェルビーイング、安全、保育に対する園全体の取り組みを映すものです。",
+      "body2": "ご家族にとっては、価値ある外部からの保証です。私たちの方針、環境、リーダーシップ、保育実践は、厳格な幼児教育の枠組みに照らして審査されています。"
+    },
+    "standards": {
+      "eyebrow": "この認証が表すもの",
+      "title": "見えて、感じられて、<em>持続する質。</em>",
+      "items": [
+        "目的のある、子ども中心の学び",
+        "安全で実効性のある子ども保護の実践",
+        "確かなリーダーシップと省察による改善",
+        "一貫した保育と、ご家族とのパートナーシップ"
+      ],
+      "assurance": "私たちの取り組みは、認証にとどまりません。子どもたちが最良のスタートを切れるよう、これからも見直し、省察し、改善を続けます。"
+    },
+    "memberships": {
+      "eyebrow": "会員資格と認定",
+      "title": "タイの<em>インターナショナルスクール・コミュニティ</em>の一員。",
+      "listAria": "会員資格と認定",
+      "imageAlt": "Annabel's の緑豊かな園庭で一緒に体を動かして遊ぶ子どもたち",
+      "imageCaption": "思いやり、好奇心、自信",
+      "items": [
+        {
+          "name": "ISAT",
+          "description": "タイ・インターナショナルスクール協会（ISAT）会員。"
+        },
+        {
+          "name": "ONESQA",
+          "description": "タイ国家教育水準・質評価機構（ONESQA）認定。"
+        }
+      ]
+    },
+    "cta": {
+      "eyebrow": "Annabel's へお越しください",
+      "title": "私たちの水準が<em>息づく姿</em>をご覧ください。",
+      "body": "認定証が語るのは物語の一部だけ。残りは、園庭での朝のひとときが語ってくれます。",
+      "button": "見学を申し込む"
+    }
+  },
+  "BlogPage": {
+    "metadata": {
+      "title": "ブログ | Annabel's Early Years",
+      "description": "Annabel's Early Years の教師陣による、幼児期についての記録 — 遊び、ことば、園庭、そして園に慣れていくまで。"
+    },
+    "head": {
+      "eyebrow": "ブログ",
+      "title": "園庭からの<em>記録。</em>",
+      "lede": "教師とリーダーシップチームによる記事です — 私たちが気づいたこと、いま読んでいるもの、そして一日のかたちを支える考え方をお伝えします。"
+    },
+    "featured": {
+      "eyebrow": "最新の記事"
+    },
+    "all": {
+      "eyebrow": "ほかの記事",
+      "title": "これまでの<em>すべての記事。</em>"
+    },
+    "readStory": "記事を読む",
+    "readingTime": "約 {minutes} 分",
+    "empty": {
+      "eyebrow": "近日公開",
+      "title": "新しい記事を準備しています。",
+      "body": "最初の記事をまとめているところです。それまでの間、ご質問があればお気軽にお問い合わせください。",
+      "link": "お問い合わせ"
+    },
+    "cta": {
+      "eyebrow": "実際にご覧ください",
+      "title": "読むだけでは<em>伝わらないこと。</em>",
+      "body": "私たちのあり方を理解するいちばんの方法は、朝のひとときを実際にご覧いただくこと。見学ツアーにぜひご参加ください。",
+      "button": "見学を予約"
+    }
+  },
+  "CalendarPage": {
+    "metadata": {
+      "title": "学校行事カレンダー | Annabel's Early Years",
+      "description": "Annabel's Early Years と Annabel's Nursery の 2026-2027 年度の行事予定。カリキュラム・モーニング、季節の行事、運動会、卒園式などをご覧いただけます。印刷用カレンダーもダウンロードできます。"
+    },
+    "head": {
+      "eyebrow": "学校行事",
+      "title": "心に残る<em>小さな一日の積み重ね。</em>",
+      "lede": "Annabel's Early Years と Annabel's Nursery のカリキュラム・モーニング、季節の行事、お祝いの日 — 一年の予定をひとつにまとめました。ご家族の計画にお役立てください。"
+    },
+    "download": {
+      "button": "行事カレンダーをダウンロード",
+      "schoolButton": "学校カレンダーをダウンロード",
+      "hint": "行事カレンダーと学校カレンダーは、どちらも1ページのPDFです。"
+    },
+    "year": {
+      "eyebrow": "{year} 年度",
+      "title": "一年を、<em>月ごとに。</em>",
+      "body": "行事は開催する園ごとに並べています。特定のクラスのための時間には、クラス名を記しています — 記載がない場合は、園全体が対象です。",
+      "upNext": "次の行事",
+      "confirmed": "記載の日程はすべて確定しています。"
+    },
+    "ranges": {
+      "range1": "2026年9月 — 2027年1月",
+      "range2": "2027年2月 — 7月"
+    },
+    "printable": {
+      "eyebrow": "冷蔵庫に貼って",
+      "title": "一年の予定を、<em>1枚に。</em>",
+      "body": "印刷用シートには、このページのすべての日程を収めています。スマートフォンに保存しても、印刷してご家族の目に留まる場所に貼っていただいてもかまいません。",
+      "cardAria": "2026-2027 年度の学校行事カレンダー（印刷用）をダウンロード",
+      "fileName": "学校行事 2026-2027",
+      "fileMeta": "PDF · A4横 · 1ページ"
+    },
+    "cta": {
+      "eyebrow": "ぜひ、ご自身の目で",
+      "title": "学校を知るいちばんの方法は、<em>ふだんの日に訪ねること。</em>",
+      "body": "平日の午前中にお越しください。庭も、教室も、子どもたちの姿もそのままご覧いただけます。",
+      "button": "見学を予約"
+    },
+    "events": {
+      "k2CurriculumMorning": {
+        "title": "K2 カリキュラム・モーニング"
+      },
+      "k1CurriculumMorning": {
+        "title": "K1 カリキュラム・モーニング"
+      },
+      "y1CurriculumMorning": {
+        "title": "Y1 カリキュラム・モーニング"
+      },
+      "preNurseryCurriculumMorning": {
+        "title": "Pre-Nursery（Bluebells）カリキュラム・モーニング"
+      },
+      "nurseryCurriculumMorningOct": {
+        "title": "Nursery（Marigolds・Buttercups）カリキュラム・モーニング"
+      },
+      "internationalDay": {
+        "title": "インターナショナル・デー",
+        "note": "文化を祝い、友情を育む"
+      },
+      "foodTastingVegetarian": {
+        "title": "給食試食会 — ベジタリアン"
+      },
+      "foodTastingNonVegetarian": {
+        "title": "給食試食会 — ノンベジタリアン"
+      },
+      "transitionToY1Workshop": {
+        "title": "ワークショップ — Y1 への進級説明会",
+        "note": "K1・K2 の保護者の皆さまへ"
+      },
+      "halloweenDay": {
+        "title": "ハロウィン・デー",
+        "note": "小さなかぼちゃ、大きな笑顔"
+      },
+      "nurserySportsDay": {
+        "title": "Annabel's Nursery 運動会"
+      },
+      "earlyYearsSportsDay": {
+        "title": "Annabel's Early Years 運動会"
+      },
+      "loyKrathong": {
+        "title": "ロイクラトン（灯籠流し）",
+        "note": "小さな灯籠に、大きな願いを · レン・ドゥアイ・カン"
+      },
+      "earlyYearsChristmasShow": {
+        "title": "Annabel's Early Yearsのクリスマス発表会"
+      },
+      "nurseryChristmasShow": {
+        "title": "Annabel's Nurseryのクリスマス発表会"
+      },
+      "nurseryCurriculumMorningJan": {
+        "title": "Nursery カリキュラム・モーニング"
+      },
+      "lunarNewYear": {
+        "title": "旧正月"
+      },
+      "schoolPhotoNursery": {
+        "title": "U Smile 記念撮影（Annabel's Nursery）"
+      },
+      "schoolPhotoEarlyYears": {
+        "title": "U Smile 記念撮影（Annabel's Early Years）"
+      },
+      "artWeekNursery": {
+        "title": "Nursery アート・ウィーク"
+      },
+      "artWeekEarlyYears": {
+        "title": "Early Years アート・ウィーク"
+      },
+      "bookWeekNursery": {
+        "title": "ブック・ウィーク",
+        "note": "Nursery ことばとコミュニケーションの週"
+      },
+      "bookWeekEarlyYears": {
+        "title": "ブック・ウィーク",
+        "note": "Early Years ことばとコミュニケーションの週"
+      },
+      "stayAndPlayPreNursery": {
+        "title": "ステイ・アンド・プレイの朝 — Pre-Nursery（Bluebells）"
+      },
+      "stayAndPlayNursery": {
+        "title": "ステイ・アンド・プレイの朝 — Nursery（Marigolds・Buttercups）"
+      },
+      "songkranFestival": {
+        "title": "ソンクラーン（タイ正月）"
+      },
+      "splashDay": {
+        "title": "スプラッシュ・デー",
+        "note": "笑顔で迎える、水かけの一日"
+      },
+      "nurseryCurriculumMorningApr": {
+        "title": "Nursery カリキュラム・モーニング"
+      },
+      "learningJourneyK1": {
+        "title": "ステイ・アンド・プレイ — 学びの歩みの朝、K1"
+      },
+      "learningJourneyK2": {
+        "title": "ステイ・アンド・プレイ — 学びの歩みの朝、K2"
+      },
+      "learningJourneyY1": {
+        "title": "ステイ・アンド・プレイ — 学びの歩みの朝、Y1"
+      },
+      "schoolAssembly": {
+        "title": "全校集会",
+        "note": "Early Years のみ"
+      },
+      "k2Graduation": {
+        "title": "K2 卒園式"
+      },
+      "summerSchool": {
+        "title": "サマースクール"
+      }
+    }
+  },
+  "ContactPage": {
+    "metadata": {
+      "title": "お問い合わせ | Annabel's Early Years",
+      "description": "バンコク・エカマイの Annabel's Early Years へ、メール・お電話・メッセージでお問い合わせください。"
+    },
+    "head": {
+      "eyebrow": "お問い合わせ",
+      "title": "お声を<em>お聞かせください。</em>",
+      "lede": "Annabel's をご検討中の方も、すでにコミュニティの一員である方も、私たちのチームがお手伝いします。"
+    },
+    "aside": {
+      "eyebrow": "ぜひ遊びにいらしてください",
+      "title": "エカマイの中心でお待ちしています。",
+      "emailLabel": "メール",
+      "telephoneLabel": "電話",
+      "addressLabel": "住所",
+      "address": "19 Ekamai Soi 10, Sukhumvit 63 Road, Phrakhanong Nua, Wattana, Bangkok 10110",
+      "imageAlt": "投影された光を一緒に探究する保育者と子ども"
+    },
+    "form": {
+      "title": "メッセージを送る",
+      "body": "フォームにご記入ください。私たちのチームがお手伝いします。"
+    },
+    "map": {
+      "eyebrow": "所在地",
+      "title": "<em>バンコク中心部</em>の緑のサンクチュアリ。",
+      "iframeTitle": "Annabel's Early Years の場所を示す Google マップ"
+    }
+  },
+  "TourPage": {
+    "metadata": {
+      "title": "見学予約 | Annabel's Early Years",
+      "description": "バンコク・エカマイの Annabel's Early Years キャンパスの個別見学をご予約ください。"
+    },
+    "head": {
+      "eyebrow": "見学予約",
+      "title": "ぜひ<em>会いにいらしてください。</em>",
+      "lede": "園庭を歩き、アトリエをのぞき、お子さまをお世話することになるスタッフとお話しください。午前中は、私たちが最もいきいきとしている時間です。"
+    },
+    "aside": {
+      "eyebrow": "見学について",
+      "title": "Annabel's を個別にご案内します。",
+      "body": "見学はゆったりと、一度に一家族ずつ。お子さまについて語り合い、私たちのアプローチを理解し、教室と園庭の実際の様子をご覧いただく機会です。",
+      "detailWeekdays": "平日のご予約",
+      "detailDuration": "所要時間は約45分",
+      "detailAddress": "19 Ekamai Soi 10, バンコク",
+      "imageAlt": "屋外で全身を使った絵の具遊びを楽しむ幼い子ども",
+      "imageCaption": "園庭での創造的な探究"
+    },
+    "form": {
+      "title": "見学を申し込む",
+      "body": "ご家族のことと、ご希望の見学時間を少しだけ教えてください。"
+    }
+  },
+  "InquiryForm": {
+    "yourName": "お名前",
+    "emailAddress": "メールアドレス",
+    "telephone": "お電話番号",
+    "childAge": "お子さまの年齢",
+    "preferredDate": "ご希望日",
+    "preferredTime": "ご希望の時間帯",
+    "selectATime": "時間帯を選択",
+    "timeMorning": "午前",
+    "timeAfternoon": "午後",
+    "howCanWeHelp": "ご用件をお選びください",
+    "enquiryGeneral": "一般的なお問い合わせ",
+    "enquiryAdmissions": "入園について",
+    "enquirySchoolTour": "見学について",
+    "enquiryCurrentFamilies": "在園のご家族",
+    "anythingWeShouldKnow": "お知らせいただきたいことはありますか？",
+    "yourMessage": "メッセージ",
+    "submitTour": "見学を申し込む",
+    "submitContact": "メッセージを送信",
+    "submitting": "送信中…",
+    "successTour": "ありがとうございます。見学のご希望をチームにお送りしました。確認メールもお届けしています。",
+    "successContact": "ありがとうございます。メッセージをチームにお送りしました。確認メールもお届けしています。",
+    "error": "送信できませんでした。ご入力内容をご確認のうえ、もう一度お試しください。",
+    "note": "ご入力いただいた内容は、Annabel's のチームへ安全に送信されます。"
+  },
+  "PlaygroupsPage": {
+    "metadata": {
+      "title": "プレイグループ | Annabel's Early Years",
+      "description": "バンコク・エカマイのAnnabel'sで毎週土曜日に開催する、生後6か月から3歳までのプレイグループ。午前9時30分〜11時30分、1回600バーツ。きょうだい・BAMBI会員料金もあります。"
+    },
+    "head": {
+      "eyebrow": "Annabel'sの土曜日の朝",
+      "title": "プレイグループ",
+      "lede": "遊ぶ時間と、成長する場所。生後6か月から3歳までのお子さまを対象に、毎週土曜日にプレイグループを開催しています。",
+      "subtitle": "小さなひととき。<em>大きな発見。</em>",
+      "joinButton": "土曜日に参加する",
+      "galleryButton": "遊びのひとときを見る"
+    },
+    "details": {
+      "eyebrow": "土曜日の朝のひととき",
+      "title": "ご参加のご案内",
+      "day": {
+        "label": "開催日",
+        "value": "土曜日",
+        "note": "毎週開催"
+      },
+      "time": {
+        "label": "時間",
+        "value": "午前9時30分〜11時30分",
+        "note": "午前中の2時間"
+      },
+      "ages": {
+        "label": "対象年齢",
+        "value": "生後6か月〜3歳",
+        "note": "小さな探検家たちのために"
+      }
+    },
+    "fees": {
+      "eyebrow": "参加費",
+      "title": "一緒に遊びましょう",
+      "body": "料金はすべて1回あたりのタイバーツです。",
+      "standard": {
+        "label": "通常料金",
+        "price": "THB 600"
+      },
+      "firstChild": {
+        "label": "きょうだい · 1人目",
+        "price": "THB 600"
+      },
+      "secondChild": {
+        "label": "きょうだい · 2人目",
+        "price": "THB 400"
+      },
+      "bambi": {
+        "label": "BAMBI会員",
+        "price": "THB 400"
+      }
+    },
+    "contact": {
+      "eyebrow": "お問い合わせ",
+      "title": "土曜日にお会いしましょう",
+      "body": "プレイグループへの参加について、詳しくはお問い合わせください。",
+      "emailLabel": "メール",
+      "phoneLabel": "電話",
+      "addressLabel": "所在地",
+      "button": "プレイグループについて問い合わせる"
+    },
+    "gallery": {
+      "eyebrow": "遊びのひとときを少しだけ",
+      "title": "小さな手に、<em>驚きいっぱいの世界。</em>",
+      "body": "小さな指で触れる砂。色との出会い。新しい発見。Annabel’sのプレイグループでのひとときをご紹介します。",
+      "note": "探検できる場所。\n子どもらしく過ごす時間。"
+    },
+    "photos": {
+      "garden": {
+        "alt": "庭で先生と一緒にプレイグループに参加する子どもたちと大人たち",
+        "caption": "みんなで過ごす土曜日の朝"
+      },
+      "kitchen": {
+        "alt": "屋外のままごとキッチンで鍋やフライパンを探索する子ども"
+      },
+      "sand": {
+        "alt": "砂場でおもちゃのトラックで遊ぶ子どもと大人",
+        "caption": "小さな車輪の大きな冒険"
+      },
+      "painting": {
+        "alt": "屋外で手を使って色と絵の具を探索する幼児",
+        "caption": "ちょっぴり汚れて、たくさん発見。"
+      },
+      "smallWorld": {
+        "alt": "砂場で恐竜のおもちゃで遊ぶ先生と子ども",
+        "caption": "想像から生まれる物語"
+      },
+      "tray": {
+        "alt": "感覚遊びのトレイでおもちゃの車を動かす子ども",
+        "caption": "自分の好奇心のままに"
+      },
+      "sensory": {
+        "alt": "感覚遊びの部屋で光るバブルチューブを探索する子ども",
+        "caption": "静かな驚きのひととき"
+      }
+    }
+  },
+  "CareersPage": {
+    "metadata": {
+      "title": "採用情報 | Annabel’s Early Years",
+      "description": "バンコクの Annabel’s Early Years で働きませんか。自己紹介と履歴書をお送りください。"
+    },
+    "head": {
+      "eyebrow": "Annabel’s の採用情報",
+      "title": "共に学び、<em>共に育つ。</em>",
+      "lede": "好奇心、つながり、発見に満ちた子ども時代を、一緒に支えませんか。幼い子どもたちへの思いを共有できる方をお待ちしています。"
+    },
+    "aside": {
+      "eyebrow": "私たちのコミュニティ",
+      "title": "思いやりと好奇心を、一緒に。",
+      "body": "Annabel’s の学びは、人との関係から始まります。ご経験と希望するお仕事をお知らせください。適した機会がある場合にご連絡いたします。",
+      "valuePlay": "自然を身近に感じながら、遊びを通して学ぶ",
+      "valueCare": "温かく、一人ひとりを大切にする幼児教育の場",
+      "imageAlt": "Annabel’s の砂場で一緒に遊ぶ先生と子どもたち"
+    },
+    "form": {
+      "title": "あなたのことを教えてください",
+      "body": "自己紹介と履歴書をお送りください。「任意」以外の項目は必須です。",
+      "name": "氏名",
+      "email": "メールアドレス",
+      "telephone": "電話番号（任意）",
+      "position": "希望職種",
+      "message": "自己紹介（任意）",
+      "resume": "履歴書 / CV",
+      "resumeHelp": "PDF、DOC、DOCX 形式、3 MB 以下。履歴書はメール添付で担当チームに直接送信されます。",
+      "consent": "送信する情報と履歴書を、応募内容の審査および採用に関する連絡のために Annabel’s が使用することに同意します。",
+      "submit": "応募する",
+      "submitting": "送信中…",
+      "note": "応募内容は学校の担当チームに届きます。適した機会がある場合にご連絡いたします。",
+      "successTitle": "ご応募ありがとうございます。",
+      "success": "応募内容と履歴書を受け取りました。確認メールをお送りしましたので、迷惑メールフォルダーもご確認ください。",
+      "successNoEmail": "応募内容と履歴書は届きましたが、確認メールを送信できませんでした。再応募は不要です。お問い合わせは annabels@annabels.ac.th まで。",
+      "errors": {
+        "invalid": "応募内容を読み取れませんでした。もう一度お試しください。",
+        "required": "必須項目を入力し、採用目的での情報利用に同意してください。",
+        "fileRequired": "履歴書を添付してください。",
+        "fileSize": "履歴書は 3 MB 以下にしてください。",
+        "fileType": "有効な PDF、DOC、DOCX 形式の履歴書を添付してください。",
+        "unavailable": "現在応募を受け付けられません。後で再試行するか annabels@annabels.ac.th へご連絡ください。",
+        "send": "送信できませんでした。入力内容は保持されています。再試行するか annabels@annabels.ac.th へご連絡ください。"
+      }
+    }
+  },
+  "FunRun": {
+    "meta": "1月のファンラン参加登録 | Annabel’s Early Years",
+    "title": "アナベルズ・ファンラン",
+    "intro": "1月のファンランに参加しませんか。お一人でも、ご家族やお友達と一緒でもお申し込みいただけます。",
+    "paymentHelp": "お支払いやイベントについてご質問がありましたら、園へお問い合わせください。",
+    "scanToPay": "PromptPayのQRコードを読み取り、上記の合計金額をAnnabels Early Yearsにお支払いください。コードをタップすると拡大できます。",
+    "openPaymentQr": "Annabels Early YearsのPromptPay QRコードを原寸大で開く",
+    "register": "参加申し込み",
+    "instructions": "参加者ごとに年齢区分を選んでください。グループに6歳以上の参加者がいる場合は、グループ全員分の支払い証明を1点アップロードしてください。",
+    "runner": "参加者 {n}",
+    "name": "氏名",
+    "ageGroup": "年齢区分",
+    "selectAgeGroup": "年齢区分を選択",
+    "ageGroups": {
+      "under6": "6歳未満",
+      "age6To12": "6〜12歳",
+      "age13To17": "13〜17歳",
+      "adult": "18歳以上"
+    },
+    "removeRunner": "参加者 {n} を削除",
+    "remove": "削除",
+    "email": "連絡先メールアドレス",
+    "add": "参加者を追加",
+    "receipt": "支払い証明",
+    "receiptHelp": "JPG、PNG、PDFのいずれか1ファイル（3 MBまで）をアップロードしてください。",
+    "consent": "参加者全員の情報を提出する許可を得ています。園が参加登録と入金確認のためにこの情報を使用することに同意します。",
+    "submit": "申し込む",
+    "sending": "送信中…",
+    "receiptError": "3 MB以下のJPG、PNGまたはPDFを選んでください。",
+    "invalid": "メールアドレス、参加者全員の氏名と年齢区分、同意欄をご確認ください。",
+    "retry": "送信を確認できませんでした。同じ情報と支払い証明でもう一度お試しください。",
+    "success": "お申し込みを受け付けました",
+    "review": "ご参加ありがとうございます。園でお支払い内容を確認します。",
+    "reference": "受付番号",
+    "emailed": "ご登録のメールアドレスに受付メールを送信しました。",
+    "saveReference": "受付メールを送信できませんでした。受付番号をお控えください。",
+    "free": "6歳未満の方は無料で参加できます。",
+    "freeSuccess": "6歳未満の方は参加無料です。お支払いと支払い証明の提出は不要です。",
+    "schedule": "2027年1月16日（土）午前7時〜午前10時",
+    "fee": "6歳以上は1名につき{amount, number}バーツです。",
+    "total": "参加費合計 · {amount, number} バーツ"
+  }
+}

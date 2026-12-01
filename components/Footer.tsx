@@ -1,5 +1,6 @@
 import Link from "next/link";
-import { ArrowRight } from "lucide-react";
+import { ArrowRight, CalendarDays } from "lucide-react";
+import { useTranslations } from "next-intl";
 
 function FacebookIcon() {
   return (
@@ -28,40 +29,48 @@ function InstagramIcon() {
 }
 
 const footerLinks = [
-  { href: "/", label: "Home" },
-  { href: "/philosophy", label: "Philosophy" },
-  { href: "/accreditation", label: "Accreditation" },
-  { href: "/book-a-tour", label: "Book a tour" },
-  { href: "/contact", label: "Contact" },
-];
+  { href: "/", key: "home" },
+  { href: "/philosophy", key: "philosophy" },
+  { href: "/accreditation", key: "accreditation" },
+  { href: "/playgroups", key: "playgroups" },
+  { href: "/fun-run", key: "funRun" },
+  { href: "/blog", key: "blog" },
+  { href: "/book-a-tour", key: "bookATour" },
+  { href: "/contact", key: "contact" },
+] as const;
 
 export function Footer() {
+  const t = useTranslations("Footer");
+  const privacy = useTranslations("PhotoPrivacy");
+  const tNav = useTranslations("Navigation");
+
   return (
     <footer className="site-footer">
       <div className="wrap">
         <div className="footer-invite">
-          <h2>Every big journey begins in a small garden.</h2>
+          <h2>{t("invite")}</h2>
           <Link className="text-link" href="/book-a-tour">
-            Book a tour
+            {t("bookATour")}
             <ArrowRight aria-hidden="true" />
           </Link>
         </div>
 
         <div className="footer-main">
           <div className="footer-brand">
-            <Link href="/" aria-label="Annabel's Early Years home">
+            <Link href="/" aria-label={tNav("homeAria")}>
               <span className="logo-mask" aria-hidden="true" />
             </Link>
-            <p>
-              A nurturing, nature-connected international kindergarten for
-              children aged 1–6 in Ekkamai, Bangkok.
-            </p>
-            <div className="social-links" aria-label="Social media">
+            <p>{t("description")}</p>
+            <Link className="btn btn-outline footer-calendar" href="/calendar">
+              <CalendarDays aria-hidden="true" />
+              {t("calendar")}
+            </Link>
+            <div className="social-links" aria-label={t("socialAria")}>
               <Link
                 href="https://www.facebook.com/annabelsearlyyears"
                 target="_blank"
                 rel="noreferrer"
-                aria-label="Annabel's Early Years on Facebook"
+                aria-label={t("facebookAria")}
               >
                 <FacebookIcon />
               </Link>
@@ -69,7 +78,7 @@ export function Footer() {
                 href="https://www.instagram.com/annabelsearlyyears"
                 target="_blank"
                 rel="noreferrer"
-                aria-label="Annabel's Early Years on Instagram"
+                aria-label={t("instagramAria")}
               >
                 <InstagramIcon />
               </Link>
@@ -77,40 +86,38 @@ export function Footer() {
           </div>
 
           <div className="footer-column">
-            <h3 className="footer-heading">Explore</h3>
-            <nav aria-label="Footer navigation">
+            <h3 className="footer-heading">{t("explore")}</h3>
+            <nav aria-label={t("footerNavAria")}>
               {footerLinks.map((link) => (
                 <Link href={link.href} key={link.href}>
-                  {link.label}
+                  {tNav(link.key)}
                 </Link>
               ))}
+              <Link href="/careers">{t("careers")}</Link>
             </nav>
           </div>
 
           <div className="footer-column footer-contact">
-            <h3 className="footer-heading">Come and say hello</h3>
+            <h3 className="footer-heading">{t("hello")}</h3>
             <a href="mailto:annabels@annabels.ac.th">annabels@annabels.ac.th</a>
             <a href="tel:+6623918181">02 391 8181</a>
-            <address>
-              19 Ekamai Soi 10, Sukhumvit 63 Road,
-              <br />
-              Phrakhanong Nua, Wattana, Bangkok 10110
-            </address>
+            <address>{t("address")}</address>
             <Link
               className="text-link"
               href="https://maps.google.com/?q=19+Ekamai+Soi+10+Sukhumvit+63+Road+Bangkok+10110"
               target="_blank"
               rel="noreferrer"
             >
-              Open in Google Maps
+              {t("openInMaps")}
               <ArrowRight aria-hidden="true" />
             </Link>
           </div>
         </div>
 
         <div className="footer-bottom">
-          <p>© {new Date().getFullYear()} Annabel&apos;s Early Years</p>
-          <p>Growing together since 2002</p>
+          <p>{t("copyright", { year: new Date().getFullYear() })}</p>
+          <Link href="/photo-privacy">{privacy("title")}</Link>
+          <p>{t("tagline")}</p>
         </div>
       </div>
     </footer>

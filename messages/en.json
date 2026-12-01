@@ -1,0 +1,717 @@
+{
+  "Metadata": {
+    "title": "Annabel's Early Years | International Kindergarten Bangkok",
+    "description": "A nurturing, nature-connected international kindergarten for children aged 1–6 in Ekkamai, Bangkok."
+  },
+  "LocaleSwitcher": {
+    "label": "Change language"
+  },
+  "Navigation": {
+    "funRun": "Fun Run",
+    "home": "Home",
+    "philosophy": "Philosophy",
+    "accreditation": "Accreditation",
+    "playgroups": "Playgroups",
+    "blog": "Blog",
+    "contact": "Contact",
+    "bookATour": "Book a tour",
+    "homeAria": "Annabel's Early Years home",
+    "primaryAria": "Primary navigation",
+    "mobileAria": "Mobile navigation",
+    "openMenu": "Open navigation menu",
+    "closeMenu": "Close navigation menu"
+  },
+  "PhotoPrivacy": {
+    "title": "Website photos and your privacy",
+    "purpose": "Annabel’s Early Years uses photographs and video to show families school life, learning activities and events.",
+    "publication": "When a child appears in a photo",
+    "permission": "Permission for the public website is a separate choice from permission to share photos with families internally. You can decline public use. Your choice will not affect your child’s place at school.",
+    "audience": "Anyone worldwide can see and copy public photos. Our website and image hosting providers help deliver them. Photos should stay online only while they serve the stated purpose and the school has permission or another applicable lawful basis.",
+    "requests": "Ask about a photo or request removal",
+    "withdrawal": "You can withdraw permission at any time. Send the page link and a short description of the photo so we can find it. Please leave identity documents out of your first message.",
+    "contact": "Contact Annabel’s Early Years by email, phone or post. If we need to check that you can act for a child, we will follow up privately.",
+    "rights": "You can also ask to access or correct your or your child’s data, or request deletion, restriction or objection where applicable. You can complain to Thailand’s Personal Data Protection Committee or, where the GDPR applies, your local data protection authority."
+  },
+  "Footer": {
+    "invite": "Every big journey begins in a small garden.",
+    "bookATour": "Book a tour",
+    "calendar": "School calendar",
+    "description": "A nurturing, nature-connected international kindergarten for children aged 1–6 in Ekkamai, Bangkok.",
+    "explore": "Explore",
+    "hello": "Come and say hello",
+    "address": "19 Ekamai Soi 10, Sukhumvit 63 Road, Phrakhanong Nua, Wattana, Bangkok 10110",
+    "openInMaps": "Open in Google Maps",
+    "copyright": "© {year} Annabel's Early Years",
+    "tagline": "Growing together since 2002",
+    "socialAria": "Social media",
+    "facebookAria": "Annabel's Early Years on Facebook",
+    "instagramAria": "Annabel's Early Years on Instagram",
+    "footerNavAria": "Footer navigation",
+    "playgroups": "Playgroups",
+    "careers": "Work with us"
+  },
+  "HomePage": {
+    "hero": {
+      "eyebrow": "International kindergarten · Ekkamai, Bangkok · Ages 1–6",
+      "title": "Childhood, given <em>room to grow.</em>",
+      "lede": "Annabel's is a nature-connected early years community in a leafy corner of Ekkamai. Since 2002, children have learned here the way children learn best — through play, relationships, and time outdoors.",
+      "bookATour": "Book a tour",
+      "ourPhilosophy": "Our philosophy"
+    },
+    "mediaNote": "The garden at Ekamai Soi 10",
+    "rhythm": {
+      "eyebrow": "The rhythm of a day",
+      "title": "Unhurried, <em>and full.</em>",
+      "body": "No two days look the same, but every day keeps a gentle shape — time to dig, to build, to ask, and to rest.",
+      "note": "Times shift gently with the season, and with what each day asks of us.",
+      "programsAria": "Choose a class to see its day"
+    },
+    "approach": {
+      "eyebrow": "Our approach",
+      "title": "Play is the work <em>of childhood.</em>",
+      "body": "We bring together the British Early Years Foundation Stage and a Reggio Emilia-inspired approach: a strong developmental foundation, and deep respect for children as capable, curious people. Our educators watch closely, listen carefully, and write down what they hear.",
+      "quote": "Look — the rain made the garden smell green.",
+      "quoteCaption": "Overheard under the rain tree, age 3",
+      "exploreLink": "Explore our philosophy",
+      "imageAlt": "An educator joining a child at Annabel's outdoor play kitchen",
+      "imageCaption": "Learning through everyday play"
+    },
+    "pillars": {
+      "eyebrow": "Why Annabel's",
+      "title": "The roots of a lifelong <em>love of learning.</em>",
+      "items": [
+        {
+          "note": "How we teach",
+          "title": "Play-led learning",
+          "copy": "A British EYFS foundation enriched by Reggio Emilia principles, where ideas begin with children's own questions and every discovery has meaning."
+        },
+        {
+          "note": "How it feels",
+          "title": "Known and cared for",
+          "copy": "Warm, experienced educators build trusted relationships, so every child arrives to a place where they are recognised, heard, and free to explore."
+        },
+        {
+          "note": "Where it happens",
+          "title": "Our garden classroom",
+          "copy": "A green sanctuary in the heart of Ekkamai — mud kitchens, climbing logs, and shade trees made for movement, imagination, and wonder."
+        }
+      ]
+    },
+    "accreditation": {
+      "eyebrow": "Internationally recognised",
+      "title": "The highest standard in <em>early years care.</em>",
+      "body": "Annabel's holds the National Day Nurseries Association Quality Counts Platinum award — independent recognition of excellence across learning, safeguarding, leadership, and care.",
+      "listAria": "Additional accreditations",
+      "aboutLink": "About our accreditation",
+      "items": [
+        {
+          "name": "ISAT",
+          "description": "Member of the International Schools Association of Thailand"
+        },
+        {
+          "name": "ONESQA",
+          "description": "Recognised by Thailand's Office for National Education Standards and Quality Assessment"
+        }
+      ]
+    },
+    "families": {
+      "eyebrow": "From our families",
+      "title": "Taken to heart, <em>told to friends.</em>",
+      "items": [
+        {
+          "quote": "Our daughter runs through the gate every morning — she thinks the garden is hers.",
+          "source": "Parent of a 3-year-old"
+        },
+        {
+          "quote": "The teachers knew our son's whole personality within a fortnight.",
+          "source": "Father of a 2-year-old"
+        },
+        {
+          "quote": "We came for the green space and stayed for the people.",
+          "source": "Mother of two Annabel's graduates"
+        },
+        {
+          "quote": "Every pick-up comes with a story about something they discovered.",
+          "source": "Parent of a 4-year-old"
+        },
+        {
+          "quote": "It felt like family from the very first visit.",
+          "source": "Mother of a 1-year-old"
+        }
+      ]
+    },
+    "cta": {
+      "eyebrow": "Come and say hello",
+      "title": "See a morning <em>unfold.</em>",
+      "body": "Walk through our garden, meet the educators, and see whether Annabel's feels like the right beginning for your family.",
+      "button": "Book your visit"
+    }
+  },
+  "PhilosophyPage": {
+    "metadata": {
+      "title": "Our Philosophy | Annabel's Early Years",
+      "description": "Discover Annabel's play-led, relationship-centred approach to early years education in Bangkok."
+    },
+    "head": {
+      "eyebrow": "Our philosophy",
+      "quote": "Why do snails carry their houses?",
+      "quoteCaption": "Asked at the mud kitchen, 9:40 on a Wednesday",
+      "lede": "We take questions like this seriously. At Annabel's, a child's curiosity is not a detour from learning — it is the curriculum, and our job is to give it room."
+    },
+    "traditions": {
+      "eyebrow": "How children learn",
+      "title": "Two traditions, <em>one approach.</em>",
+      "body1": "The British Early Years Foundation Stage gives our days a strong developmental backbone — clear goals for communication, movement, thinking, and wellbeing from age one to six.",
+      "body2": "Reggio Emilia-inspired practice shapes how we get there. Children are capable, curious participants in their own learning. Our educators observe closely, listen carefully, and build experiences that extend each child's thinking without rushing the process.",
+      "imageAlt": "Three children exploring animal figures through light and shadow",
+      "imageCaption": "Exploring light and shadow"
+    },
+    "principles": {
+      "eyebrow": "What guides us",
+      "title": "Learning with heart, purpose, and <em>room to grow.</em>",
+      "items": [
+        {
+          "note": "Principle one",
+          "title": "Curiosity leads",
+          "copy": "Children learn deeply when ideas begin with their own questions, interests, and discoveries — so we follow their lead, and extend it with intention."
+        },
+        {
+          "note": "Principle two",
+          "title": "Relationships carry learning",
+          "copy": "Warm, trusted relationships give every child the confidence to explore, communicate, and belong. Nothing we do works without them."
+        },
+        {
+          "note": "Principle three",
+          "title": "Nature is a teacher",
+          "copy": "Our garden invites movement, wonder, thoughtful risk, and care for living things — lessons no worksheet can offer."
+        }
+      ]
+    },
+    "fieldNotes": {
+      "eyebrow": "Documentation",
+      "title": "We listen, watch, and <em>write it down.</em>",
+      "body": "Our educators keep field notes — the questions, theories, and small triumphs of each day. They shape what we plan next, and they become a record families treasure.",
+      "items": [
+        {
+          "quote": "If I water the stone, will it grow?",
+          "caption": "The planting beds, 9:20 — a week of experiments followed"
+        },
+        {
+          "quote": "The ants are going to work, like Papa.",
+          "caption": "Under the shade trees, 10:05 — mapped the ant trail together"
+        },
+        {
+          "quote": "My tower needs a door, so the wind can visit.",
+          "caption": "The block corner, 14:10 — engineering, and hospitality"
+        }
+      ]
+    },
+    "cta": {
+      "eyebrow": "See it in action",
+      "title": "Come and experience an <em>Annabel's day.</em>",
+      "body": "The best way to understand our approach is to watch it happen — join us for a morning tour.",
+      "button": "Book a tour"
+    }
+  },
+  "AccreditationPage": {
+    "metadata": {
+      "title": "Accreditation | Annabel's Early Years",
+      "description": "Learn about Annabel's Quality Counts Platinum recognition, ISAT membership, ONESQA recognition, and commitment to outstanding early years care."
+    },
+    "head": {
+      "eyebrow": "Accreditation",
+      "title": "Standards you <em>can see.</em>",
+      "lede": "Warmth is easy to feel on a visit. Accreditation is how we show it is matched by rigour — independent reviews of the standards that shape every part of life at Annabel's."
+    },
+    "award": {
+      "eyebrow": "The highest standard",
+      "title": "A culture of quality, reflected in <em>everyday practice.</em>",
+      "body1": "Annabel's has achieved Platinum recognition through the National Day Nurseries Association Quality Counts programme — the programme's highest level. The award reflects a whole-school commitment to children's learning, wellbeing, safety, and care.",
+      "body2": "For families, it offers valuable external assurance: our policies, environments, leadership, and teaching practice are reviewed against a rigorous early years framework."
+    },
+    "standards": {
+      "eyebrow": "What it represents",
+      "title": "Quality that can be seen, felt, <em>and sustained.</em>",
+      "items": [
+        "Purposeful, child-centred learning",
+        "Safe and effective safeguarding practice",
+        "Strong leadership and reflective improvement",
+        "Consistent care and family partnerships"
+      ],
+      "assurance": "Our commitment goes beyond an award. We continue to review, reflect, and improve so children receive the strongest possible start."
+    },
+    "memberships": {
+      "eyebrow": "Memberships & recognition",
+      "title": "Part of Thailand's international <em>school community.</em>",
+      "listAria": "Memberships and recognition",
+      "imageAlt": "Children moving and playing together in Annabel's leafy garden",
+      "imageCaption": "Care, curiosity, and confidence",
+      "items": [
+        {
+          "name": "ISAT",
+          "description": "Member of the International Schools Association of Thailand."
+        },
+        {
+          "name": "ONESQA",
+          "description": "Recognised through Thailand's Office for National Education Standards and Quality Assessment."
+        }
+      ]
+    },
+    "cta": {
+      "eyebrow": "Visit Annabel's",
+      "title": "See our standards <em>brought to life.</em>",
+      "body": "Certificates tell one part of the story. A morning in the garden tells the rest.",
+      "button": "Arrange a visit"
+    }
+  },
+  "BlogPage": {
+    "metadata": {
+      "title": "Blog | Annabel's Early Years",
+      "description": "Notes on early childhood from the teachers at Annabel's Early Years — on play, language, the garden, and settling in."
+    },
+    "head": {
+      "eyebrow": "Blog",
+      "title": "Notes from <em>the garden.</em>",
+      "lede": "Writing from our teachers and leadership team — what we notice, what we are reading, and the thinking behind the way a day is shaped here."
+    },
+    "featured": {
+      "eyebrow": "Latest"
+    },
+    "all": {
+      "eyebrow": "More writing",
+      "title": "Everything <em>we've written.</em>"
+    },
+    "readStory": "Read the story",
+    "readingTime": "{minutes} min read",
+    "empty": {
+      "eyebrow": "Coming soon",
+      "title": "New writing is on its way.",
+      "body": "We are putting the first pieces together. In the meantime, we would be glad to answer anything directly.",
+      "link": "Get in touch"
+    },
+    "cta": {
+      "eyebrow": "Come and see",
+      "title": "Reading only goes <em>so far.</em>",
+      "body": "The best way to understand how we work is to watch a morning unfold. Join us for a tour.",
+      "button": "Book a tour"
+    }
+  },
+  "CalendarPage": {
+    "metadata": {
+      "title": "School Calendar | Annabel's Early Years",
+      "description": "Curriculum mornings, festivals, sports days and celebrations at Annabel's Early Years and Annabel's Nursery for the 2026-2027 academic year. Download the printable calendar."
+    },
+    "head": {
+      "eyebrow": "School events",
+      "title": "A year of small days <em>worth keeping.</em>",
+      "lede": "Curriculum mornings, festivals and celebrations across Annabel's Early Years and Annabel's Nursery — gathered in one place so you can plan the year with us."
+    },
+    "download": {
+      "button": "Download the events calendar",
+      "schoolButton": "Download the school calendar",
+      "hint": "School events and the school calendar, each as a one-page PDF."
+    },
+    "year": {
+      "eyebrow": "Academic year {year}",
+      "title": "The year, <em>month by month.</em>",
+      "body": "Events are listed by the school they belong to. Where a morning is set aside for one class, the class is named — if it is not listed, the whole school is welcome.",
+      "upNext": "Up next",
+      "confirmed": "All listed dates are confirmed."
+    },
+    "ranges": {
+      "range1": "September 2026 — January 2027",
+      "range2": "February — July 2027"
+    },
+    "printable": {
+      "eyebrow": "For the fridge door",
+      "title": "The whole year on <em>a single page.</em>",
+      "body": "The printed sheet carries every date on this page. Save it to your phone, or print it and keep it somewhere the whole family walks past.",
+      "cardAria": "Download the printable school events calendar for 2026-2027",
+      "fileName": "School Events 2026-2027",
+      "fileMeta": "PDF · A4 landscape · 1 page"
+    },
+    "cta": {
+      "eyebrow": "Come and see for yourself",
+      "title": "The best way to know a school is <em>to visit on a normal day.</em>",
+      "body": "Join us on a weekday morning and see the garden, the classrooms and the children at work.",
+      "button": "Book a tour"
+    },
+    "events": {
+      "k2CurriculumMorning": {
+        "title": "K2 Curriculum Morning"
+      },
+      "k1CurriculumMorning": {
+        "title": "K1 Curriculum Morning"
+      },
+      "y1CurriculumMorning": {
+        "title": "Y1 Curriculum Morning"
+      },
+      "preNurseryCurriculumMorning": {
+        "title": "Pre-Nursery (Bluebells) Curriculum Morning"
+      },
+      "nurseryCurriculumMorningOct": {
+        "title": "Nursery (Marigolds and Buttercups) Curriculum Morning"
+      },
+      "internationalDay": {
+        "title": "International Day",
+        "note": "Celebrating Cultures, Creating Friendships"
+      },
+      "foodTastingVegetarian": {
+        "title": "School Food Tasting Day — vegetarian"
+      },
+      "foodTastingNonVegetarian": {
+        "title": "School Food Tasting Day — non-vegetarian"
+      },
+      "transitionToY1Workshop": {
+        "title": "Workshop — Transition to Y1 Meeting",
+        "note": "For K1 and K2 parents"
+      },
+      "halloweenDay": {
+        "title": "Halloween Day",
+        "note": "Little Pumpkins, Big Smiles"
+      },
+      "nurserySportsDay": {
+        "title": "Annabel's Nursery Sports Day"
+      },
+      "earlyYearsSportsDay": {
+        "title": "Annabel's Early Years Sports Day"
+      },
+      "loyKrathong": {
+        "title": "Loy Krathong",
+        "note": "Tiny Krathongs, Big Dreams · Len Duay Khan"
+      },
+      "earlyYearsChristmasShow": {
+        "title": "Annabel's Early Years Christmas Show"
+      },
+      "nurseryChristmasShow": {
+        "title": "Annabel's Nursery Christmas Show"
+      },
+      "nurseryCurriculumMorningJan": {
+        "title": "Nursery Curriculum Morning"
+      },
+      "lunarNewYear": {
+        "title": "Lunar New Year"
+      },
+      "schoolPhotoNursery": {
+        "title": "U Smile School Photo (Annabel's Nursery)"
+      },
+      "schoolPhotoEarlyYears": {
+        "title": "U Smile School Photo (Annabel's Early Years)"
+      },
+      "artWeekNursery": {
+        "title": "Art Week at Nursery"
+      },
+      "artWeekEarlyYears": {
+        "title": "Art Week at Early Years"
+      },
+      "bookWeekNursery": {
+        "title": "Book Week",
+        "note": "Language and Communication Week at Nursery"
+      },
+      "bookWeekEarlyYears": {
+        "title": "Book Week",
+        "note": "Language and Communication Week at Early Years"
+      },
+      "stayAndPlayPreNursery": {
+        "title": "Stay and Play Morning — Pre-Nursery (Bluebells)"
+      },
+      "stayAndPlayNursery": {
+        "title": "Stay and Play Morning — Nursery (Marigolds & Buttercups)"
+      },
+      "songkranFestival": {
+        "title": "Songkran Festival"
+      },
+      "splashDay": {
+        "title": "Splash Day",
+        "note": "Splashing into Songkran with Smiles"
+      },
+      "nurseryCurriculumMorningApr": {
+        "title": "Nursery Curriculum Morning"
+      },
+      "learningJourneyK1": {
+        "title": "Stay and Play — Learning Journey Morning, K1"
+      },
+      "learningJourneyK2": {
+        "title": "Stay and Play — Learning Journey Morning, K2"
+      },
+      "learningJourneyY1": {
+        "title": "Stay and Play — Learning Journey Morning, Y1"
+      },
+      "schoolAssembly": {
+        "title": "School Assembly",
+        "note": "Early Years only"
+      },
+      "k2Graduation": {
+        "title": "K2 Graduation Day"
+      },
+      "summerSchool": {
+        "title": "Summer School"
+      }
+    }
+  },
+  "ContactPage": {
+    "metadata": {
+      "title": "Contact | Annabel's Early Years",
+      "description": "Contact Annabel's Early Years in Ekkamai, Bangkok by email, telephone, or message."
+    },
+    "head": {
+      "eyebrow": "Contact us",
+      "title": "We would love to <em>hear from you.</em>",
+      "lede": "Whether you are considering Annabel's or are already part of our community, our team is here to help."
+    },
+    "aside": {
+      "eyebrow": "Come and say hello",
+      "title": "Find us in the heart of Ekkamai.",
+      "emailLabel": "Email",
+      "telephoneLabel": "Telephone",
+      "addressLabel": "Address",
+      "address": "19 Ekamai Soi 10, Sukhumvit 63 Road, Phrakhanong Nua, Wattana, Bangkok 10110",
+      "imageAlt": "An educator and child investigating projected light together"
+    },
+    "form": {
+      "title": "Send us a message",
+      "body": "Complete the form and our team will be ready to help."
+    },
+    "map": {
+      "eyebrow": "Our location",
+      "title": "A green sanctuary in <em>central Bangkok.</em>",
+      "iframeTitle": "Google Map showing Annabel's Early Years"
+    }
+  },
+  "TourPage": {
+    "metadata": {
+      "title": "Book a Tour | Annabel's Early Years",
+      "description": "Arrange a personal tour of Annabel's Early Years campus in Ekkamai, Bangkok."
+    },
+    "head": {
+      "eyebrow": "Book a tour",
+      "title": "Come and <em>meet us.</em>",
+      "lede": "Walk the garden, peek into the atelier, and talk with the people who would care for your child. Mornings show us at our busiest and best."
+    },
+    "aside": {
+      "eyebrow": "Your visit",
+      "title": "A personal introduction to Annabel's.",
+      "body": "Tours are unhurried and one family at a time — a chance to talk about your child, understand our approach, and see our classrooms and garden in action.",
+      "detailWeekdays": "Weekday appointments",
+      "detailDuration": "Allow around 45 minutes",
+      "detailAddress": "19 Ekamai Soi 10, Bangkok",
+      "imageAlt": "A young child exploring colour through whole-body painting outdoors",
+      "imageCaption": "Creative exploration in the garden"
+    },
+    "form": {
+      "title": "Request a tour",
+      "body": "Tell us a little about your family and preferred visit time."
+    }
+  },
+  "InquiryForm": {
+    "yourName": "Your name",
+    "emailAddress": "Email address",
+    "telephone": "Telephone",
+    "childAge": "Child's age",
+    "preferredDate": "Preferred date",
+    "preferredTime": "Preferred time",
+    "selectATime": "Select a time",
+    "timeMorning": "Morning",
+    "timeAfternoon": "Afternoon",
+    "howCanWeHelp": "How can we help?",
+    "enquiryGeneral": "General enquiry",
+    "enquiryAdmissions": "Admissions",
+    "enquirySchoolTour": "School tour",
+    "enquiryCurrentFamilies": "Current families",
+    "anythingWeShouldKnow": "Anything we should know?",
+    "yourMessage": "Your message",
+    "submitTour": "Request a tour",
+    "submitContact": "Send your message",
+    "submitting": "Sending…",
+    "successTour": "Thank you. Your tour request has been sent to our team, and a confirmation email is on its way to you.",
+    "successContact": "Thank you. Your message has been sent to our team, and a confirmation email is on its way to you.",
+    "error": "We couldn't send your message. Please check your details and try again.",
+    "note": "Your details will be sent securely to the Annabel's team."
+  },
+  "PlaygroupsPage": {
+    "metadata": {
+      "title": "Playgroups | Annabel's Early Years",
+      "description": "Weekly Saturday playgroups at Annabel's in Ekkamai, Bangkok, for ages 6 months to 3 years. 9.30am–11.30am, THB 600 per session, with sibling and BAMBI member rates."
+    },
+    "head": {
+      "eyebrow": "Saturday mornings at Annabel's",
+      "title": "Playgroups",
+      "lede": "A little time to play, a little room to grow. Join our weekly Saturday playgroup for children aged 6 months to 3 years.",
+      "subtitle": "Little moments.<em>Big discoveries.</em>",
+      "joinButton": "Join a Saturday",
+      "galleryButton": "A peek at playtime"
+    },
+    "details": {
+      "eyebrow": "Your Saturday morning",
+      "title": "Plan your visit",
+      "day": {
+        "label": "Day",
+        "value": "Saturdays",
+        "note": "Every week"
+      },
+      "time": {
+        "label": "Time",
+        "value": "9.30am–11.30am",
+        "note": "A two-hour morning session"
+      },
+      "ages": {
+        "label": "Ages",
+        "value": "6 months to 3 years",
+        "note": "For our youngest explorers"
+      }
+    },
+    "fees": {
+      "eyebrow": "Session fees",
+      "title": "Come along and play",
+      "body": "All prices are in Thai baht, per session.",
+      "standard": {
+        "label": "Standard session",
+        "price": "THB 600"
+      },
+      "firstChild": {
+        "label": "Siblings · 1st child",
+        "price": "THB 600"
+      },
+      "secondChild": {
+        "label": "Siblings · 2nd child",
+        "price": "THB 400"
+      },
+      "bambi": {
+        "label": "BAMBI members",
+        "price": "THB 400"
+      }
+    },
+    "contact": {
+      "eyebrow": "Get in touch",
+      "title": "See you on Saturday",
+      "body": "Contact us to find out more about joining a playgroup.",
+      "emailLabel": "Email us",
+      "phoneLabel": "Call us",
+      "addressLabel": "Find us",
+      "button": "Ask about playgroups"
+    },
+    "gallery": {
+      "eyebrow": "A little glimpse of playtime",
+      "title": "Small hands.<em>A world of wonder.</em>",
+      "body": "Sand between little fingers. A splash of colour. Something new to discover. Here are a few moments from playgroup at Annabel’s.",
+      "note": "Room to explore.\nTime to be little."
+    },
+    "photos": {
+      "garden": {
+        "alt": "Children and grown-ups gathering with a teacher for playgroup in the garden",
+        "caption": "Saturday mornings, shared together"
+      },
+      "kitchen": {
+        "alt": "A child exploring pots and pans in the outdoor mud kitchen"
+      },
+      "sand": {
+        "alt": "A child and grown-up playing with toy trucks in the sandpit",
+        "caption": "Big adventures for little wheels"
+      },
+      "painting": {
+        "alt": "A young child exploring colourful paint with their hands outdoors",
+        "caption": "A little mess. A lot of discovery."
+      },
+      "smallWorld": {
+        "alt": "A teacher and child playing with toy dinosaurs in the sandpit",
+        "caption": "Stories waiting to be imagined"
+      },
+      "tray": {
+        "alt": "A child moving toy vehicles through a sensory tray",
+        "caption": "Following their own curiosity"
+      },
+      "sensory": {
+        "alt": "A child exploring a glowing bubble tube in the sensory room",
+        "caption": "Quiet moments of wonder"
+      }
+    }
+  },
+  "CareersPage": {
+    "metadata": {
+      "title": "Work with us | Annabel’s Early Years",
+      "description": "Explore careers at Annabel’s Early Years in Bangkok. Introduce yourself and send your résumé to our team."
+    },
+    "head": {
+      "eyebrow": "Careers at Annabel’s",
+      "title": "Room to grow. <em>Together.</em>",
+      "lede": "Help make childhood a time of curiosity, connection, and discovery. We’d love to hear from people who share our care for young children."
+    },
+    "aside": {
+      "eyebrow": "Our community",
+      "title": "Bring your care. Share your curiosity.",
+      "body": "At Annabel’s, learning begins with relationships. Tell us about your experience and the kind of role you’re looking for. We’ll be in touch if there’s a suitable opportunity.",
+      "valuePlay": "Learning through play, with nature close by",
+      "valueCare": "A warm, thoughtful early years community",
+      "imageAlt": "An educator and children exploring the sandpit together at Annabel’s"
+    },
+    "form": {
+      "title": "Introduce yourself",
+      "body": "Tell us a little about yourself and attach your résumé. Fields without “optional” are required.",
+      "name": "Full name",
+      "email": "Email address",
+      "telephone": "Telephone (optional)",
+      "position": "Position of interest",
+      "message": "A little about you (optional)",
+      "resume": "Your résumé / CV",
+      "resumeHelp": "PDF, DOC, or DOCX. Maximum 3 MB. Your résumé is sent privately to our team as an email attachment.",
+      "consent": "I agree that Annabel’s may use my information and résumé to review my application and contact me about recruitment.",
+      "submit": "Send application",
+      "submitting": "Sending your application…",
+      "note": "Your application will reach our school team. We’ll contact you if there is a suitable opportunity.",
+      "successTitle": "Thank you for introducing yourself.",
+      "success": "Your application and résumé have reached our team. We’ve sent an acknowledgement to your email; please check your spam folder too.",
+      "successNoEmail": "Your application and résumé have reached our team, but we couldn’t send your acknowledgement email. You do not need to apply again. For updates, contact annabels@annabels.ac.th.",
+      "errors": {
+        "invalid": "We couldn’t read your application. Please try again.",
+        "required": "Please complete the required fields and agree to the use of your information for recruitment.",
+        "fileRequired": "Please attach your résumé.",
+        "fileSize": "Your résumé must be 3 MB or smaller.",
+        "fileType": "Please upload a valid PDF, DOC, or DOCX résumé.",
+        "unavailable": "Applications are temporarily unavailable. Please try later or email annabels@annabels.ac.th.",
+        "send": "We couldn’t send your application. Your details are still here. Please try again or email annabels@annabels.ac.th."
+      }
+    }
+  },
+  "FunRun": {
+    "meta": "January Fun Run registration | Annabel’s Early Years",
+    "title": "Annabel’s Fun Run",
+    "intro": "Join the January Fun Run on your own or bring a group of family and friends.",
+    "paymentHelp": "Contact the school if you have questions about payment or the run.",
+    "scanToPay": "Scan the PromptPay QR code to pay the total shown above to Annabels Early Years. Tap the code to open it at full size.",
+    "openPaymentQr": "Open the full-size PromptPay QR code for Annabels Early Years",
+    "register": "Register for the run",
+    "instructions": "Choose an age group for each runner. If anyone in your group is 6 or older, upload one payment receipt for the whole group.",
+    "runner": "Runner {n}",
+    "name": "Full name",
+    "ageGroup": "Age group",
+    "selectAgeGroup": "Select an age group",
+    "ageGroups": {
+      "under6": "Under 6",
+      "age6To12": "6–12",
+      "age13To17": "13–17",
+      "adult": "18+"
+    },
+    "removeRunner": "Remove runner {n}",
+    "remove": "Remove",
+    "email": "Contact email",
+    "add": "Add another runner",
+    "receipt": "Payment receipt",
+    "receiptHelp": "Upload one JPG, PNG or PDF for this registration, up to 3 MB.",
+    "consent": "I have permission to submit these details for every runner and agree that Annabel’s may use them to manage this registration and check the payment.",
+    "submit": "Submit registration",
+    "sending": "Submitting…",
+    "receiptError": "Choose a JPG, PNG or PDF receipt up to 3 MB.",
+    "invalid": "Check the contact email, each runner’s name and age group, and the consent box.",
+    "retry": "We couldn’t confirm your submission. Please try again with the same details and receipt.",
+    "success": "Registration received",
+    "review": "Thank you for joining us. The school will review your payment receipt.",
+    "reference": "Registration reference",
+    "emailed": "We’ve sent an acknowledgement to your contact email.",
+    "saveReference": "Please save your reference. We couldn’t send your acknowledgement email.",
+    "free": "Runners under 6 enter free.",
+    "freeSuccess": "Runners under 6 enter free. No payment or receipt is needed.",
+    "schedule": "Saturday 16 January 2027, 7am to 10am",
+    "fee": "฿{amount, number} per runner aged 6 or over.",
+    "total": "Registration total · ฿{amount, number}"
+  }
+}
