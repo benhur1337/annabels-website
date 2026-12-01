@@ -31,6 +31,8 @@ function InstagramIcon() {
 const footerLinks = [
   { href: "/", key: "home" },
   { href: "/philosophy", key: "philosophy" },
+  { href: "/history", key: "history" },
+  { href: "/curriculum", key: "curriculum" },
   { href: "/accreditation", key: "accreditation" },
   { href: "/playgroups", key: "playgroups" },
   { href: "/fun-run", key: "funRun" },
