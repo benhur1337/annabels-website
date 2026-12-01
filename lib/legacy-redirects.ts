@@ -9,7 +9,7 @@ const replacements: Record<string, string> = {
 };
 
 const currentPages = new Set([
-  "/", "/philosophy", "/accreditation", "/contact", "/calendar",
+  "/", "/philosophy", "/history", "/curriculum", "/accreditation", "/contact", "/calendar",
   "/book-a-tour", "/playgroups", "/blog", "/careers", "/fun-run",
 ]);
 

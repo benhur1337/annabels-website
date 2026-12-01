@@ -22,6 +22,8 @@ const PAGES_UPDATED = new Date("2026-09-03T00:00:00.000Z");
 const staticRoutes = [
   { path: "/", changeFrequency: "monthly", priority: 1 },
   { path: "/philosophy", changeFrequency: "yearly", priority: 0.8 },
+  { path: "/history", changeFrequency: "yearly", priority: 0.7 },
+  { path: "/curriculum", changeFrequency: "yearly", priority: 0.8 },
   { path: "/accreditation", changeFrequency: "yearly", priority: 0.8 },
   { path: "/book-a-tour", changeFrequency: "yearly", priority: 0.8 },
   { path: "/calendar", changeFrequency: "monthly", priority: 0.7 },

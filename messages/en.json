@@ -9,7 +9,10 @@
   "Navigation": {
     "funRun": "Fun Run",
     "home": "Home",
+    "about": "About",
     "philosophy": "Philosophy",
+    "history": "History",
+    "curriculum": "Curriculum",
     "accreditation": "Accreditation",
     "playgroups": "Playgroups",
     "blog": "Blog",
@@ -210,6 +213,176 @@
       "eyebrow": "See it in action",
       "title": "Come and experience an <em>Annabel's day.</em>",
       "body": "The best way to understand our approach is to watch it happen — join us for a morning tour.",
+      "button": "Book a tour"
+    }
+  },
+  "HistoryPage": {
+    "metadata": {
+      "title": "Our History | Annabel's Early Years",
+      "description": "How Annabel's Early Years grew from one classroom in 2002 into an award-winning garden school in Ekamai, Bangkok."
+    },
+    "head": {
+      "eyebrow": "Our history",
+      "title": "From one classroom to a school <em>where children grow.</em>",
+      "lede": "Annabel Hamill-Stewart opened Annabel's in 2002 with a single assistant and a simple belief: young children learn best surrounded by nature, kindness, and room to be curious."
+    },
+    "founder": {
+      "eyebrow": "From our founder",
+      "title": "It began with <em>one assistant.</em>",
+      "quote1": "I started Annabel's in 2002 with help from a single assistant. The demand for quality and modern education was high, and the desire for a creative, natural approach that encouraged children to flourish and grow was strong.",
+      "quote2": "It has been wonderful to see hundreds of children who started their education at Annabel's over 20 years ago finish school, go to top universities and onwards to find their place in the world.",
+      "caption": "Annabel Hamill-Stewart, founder",
+      "imageAlt": "Two children dancing barefoot under a shady tree in the school garden, a hammock swing behind them",
+      "imageCaption": "The garden, hidden from the road"
+    },
+    "timeline": {
+      "eyebrow": "How we grew",
+      "title": "Twenty years of <em>growing up together.</em>",
+      "items": [
+        {
+          "when": "2002",
+          "title": "The first classroom",
+          "copy": "Annabel opens the school with one assistant, answering families' wish for a creative, nature-led start to education in Bangkok."
+        },
+        {
+          "when": "The years that followed",
+          "title": "A bustling school",
+          "copy": "Word spreads between families and the school grows quickly, adding classrooms, libraries, an atelier, and gardens unseen from the road."
+        },
+        {
+          "when": "A second campus",
+          "title": "Annabel's Nursery",
+          "copy": "A home-from-home Nursery opens opposite the Early Years campus, so the youngest children settle in gently and move up to a place they already know."
+        },
+        {
+          "when": "Twenty years on",
+          "title": "Our first children graduate",
+          "copy": "Hundreds of children who began at Annabel's have finished school, gone on to top universities, and found their place in the world."
+        },
+        {
+          "when": "Today",
+          "title": "NDNA Platinum",
+          "copy": "Annabel's holds the NDNA Platinum International Award, one of only two schools in Thailand to do so, in recognition of our staff, our community, and the children's learning every day."
+        }
+      ]
+    },
+    "constant": {
+      "eyebrow": "What hasn't changed",
+      "title": "The same vision <em>since day one.</em>",
+      "body1": "Annabel's has always stayed true to its original idea: a school where children grow surrounded and inspired by nature, are taught with kindness and compassion, and are encouraged in their creativity and understanding of the world.",
+      "body2": "Many of our staff have been part of the Annabel's family for years. Their experience and care are why the smiles at drop-off and the cheerful goodbyes at home time have stayed the same as the school has grown."
+    },
+    "cta": {
+      "eyebrow": "Visit us",
+      "title": "Be part of <em>the next chapter.</em>",
+      "body": "See the gardens, meet our teachers, and find out how your child's story at Annabel's could begin.",
+      "button": "Book a tour"
+    }
+  },
+  "CurriculumPage": {
+    "metadata": {
+      "title": "Our Curriculum | Annabel's Early Years",
+      "description": "How Annabel's combines the British EYFS curriculum with a Reggio Emilia-inspired approach for young children in Bangkok."
+    },
+    "head": {
+      "eyebrow": "Curriculum",
+      "title": "Play is how young children <em>learn best.</em>",
+      "lede": "We follow the British Early Years Foundation Stage (EYFS), a play-based framework for learning and development, and enrich it with a Reggio Emilia-inspired approach and our own international perspective."
+    },
+    "areas": {
+      "eyebrow": "Areas of learning",
+      "title": "Seven areas, <em>one whole child.</em>",
+      "body": "The EYFS sets out what children learn in their earliest years. Three prime areas build the foundations, and four specific areas grow from them.",
+      "prime": {
+        "label": "Prime areas",
+        "summary": "The foundations every other kind of learning depends on.",
+        "items": [
+          {
+            "title": "Personal, social and emotional development",
+            "copy": "Through warm relationships and play together, children learn to understand their feelings, make friends, show empathy, and become independent, responsible learners."
+          },
+          {
+            "title": "Communication and language",
+            "copy": "Conversations, stories, and songs help children express their thoughts and feelings with confidence, and build strong listening, speaking, and understanding."
+          },
+          {
+            "title": "Physical development",
+            "copy": "Running, climbing, balancing, drawing, and early writing build coordination, strength, and fine motor control, and the confidence that comes with them."
+          }
+        ]
+      },
+      "specific": {
+        "label": "Specific areas",
+        "summary": "The skills and knowledge that grow from those foundations, explored hands-on indoors and out.",
+        "items": [
+          {
+            "title": "Literacy",
+            "copy": "Stories, rhymes, and mark-making help children become confident readers and writers."
+          },
+          {
+            "title": "Mathematics",
+            "copy": "Counting, sorting, building, and measuring develop children's understanding of number, pattern, and problem-solving."
+          },
+          {
+            "title": "Understanding the world",
+            "copy": "Children explore and make sense of the world around them, observing, questioning, and experimenting in the classroom and the garden."
+          },
+          {
+            "title": "Expressive arts and design",
+            "copy": "Art, music, dance, role play, construction, and imaginative play give children many ways to explore ideas and express themselves."
+          }
+        ]
+      }
+    },
+    "learning": {
+      "eyebrow": "How children learn",
+      "title": "Three habits of <em>a confident learner.</em>",
+      "body": "The EYFS also describes the characteristics of effective learning: how children approach learning, not only what they learn. We notice and nurture them every day.",
+      "items": [
+        {
+          "title": "Playing and exploring",
+          "copy": "Investigating and experimenting, which builds creativity, imagination, and problem-solving."
+        },
+        {
+          "title": "Active learning",
+          "copy": "Staying involved and trying again, which builds concentration, persistence, and self-motivation."
+        },
+        {
+          "title": "Creating and thinking critically",
+          "copy": "Making connections and trying different approaches, which builds reasoning and decision-making."
+        }
+      ],
+      "imageAlt": "A toddler crawling across a giant sheet of finger paint on the lawn"
+    },
+    "reggio": {
+      "eyebrow": "Reggio Emilia inspiration",
+      "title": "A hundred ways of <em>thinking and learning.</em>",
+      "body": "Children at Annabel's draw, sculpt, dance, move, and role-play. Inspired by Reggio Emilia, we value each of these as a language for showing what a child understands.",
+      "items": [
+        {
+          "title": "The environment as a teacher",
+          "copy": "Light-filled classrooms and our atelier are full of interesting materials that spark curiosity and invite exploration."
+        },
+        {
+          "title": "Capable children",
+          "copy": "Each child takes the lead in their own exploration, with teachers guiding them towards goals they can enjoy."
+        },
+        {
+          "title": "Learning together",
+          "copy": "Teachers observe and guide rather than simply instruct, and children's questions are always valued."
+        },
+        {
+          "title": "Making learning visible",
+          "copy": "We document learning in photos, notes, and children's work, shared with families on Seesaw and in personal Learning Journey books."
+        }
+      ],
+      "imageAlt": "A teacher and a child exploring coloured light through a clear sheet",
+      "imageCaption": "Exploring projected light"
+    },
+    "cta": {
+      "eyebrow": "See it in action",
+      "title": "Watch the curriculum <em>come to life.</em>",
+      "body": "Join us for a morning tour and see how a day of play adds up to real learning.",
       "button": "Book a tour"
     }
   },
