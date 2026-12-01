@@ -3,7 +3,7 @@ import { randomBytes } from "node:crypto";
 import test from "node:test";
 import { buildFunRunConfirmationEmail } from "../app/api/inquiries/emails";
 import { readMultipart } from "../lib/multipart";
-import { AGE_GROUPS, MAX_RUNNERS, readRunners, runnerFee } from "../lib/fun-run";
+import { AGE_GROUPS, MAX_RUNNERS, TSHIRT_SIZES, readRunners, runnerFee } from "../lib/fun-run";
 import { registrationsCsv, registrationsExcel } from "../lib/fun-run-export";
 import { openRoster, receiptType, seal, unseal } from "../lib/fun-run-storage";
 
@@ -12,6 +12,7 @@ function roster() {
   for (const [i, ageGroup] of AGE_GROUPS.entries()) {
     form.append("runnerName", `บี ${i + 1}`);
     form.append("ageGroup", ageGroup);
+    form.append("tshirtSize", TSHIRT_SIZES[i]);
   }
   return form;
 }
@@ -25,6 +26,7 @@ test("a group requires one valid age group per runner and derives the entry cate
 
   const invalid = new FormData();
   invalid.set("runnerName", "Runner");
+  invalid.set("tshirtSize", "M");
   for (const ageGroup of ["", "other"]) {
     invalid.set("ageGroup", ageGroup);
     assert.equal(readRunners(invalid), null);
@@ -32,18 +34,26 @@ test("a group requires one valid age group per runner and derives the entry cate
   invalid.delete("ageGroup");
   assert.equal(readRunners(invalid), null);
   invalid.set("ageGroup", "adult");
+  for (const tshirtSize of ["", "XXXL"]) {
+    invalid.set("tshirtSize", tshirtSize);
+    assert.equal(readRunners(invalid), null);
+  }
+  invalid.delete("tshirtSize");
+  assert.equal(readRunners(invalid), null);
+  invalid.set("tshirtSize", "M");
   invalid.set("runnerName", " ");
   assert.equal(readRunners(invalid), null);
 
   form.set("category", "child");
   form.set("document", "passport");
   form.set("number", "A012345");
-  assert.deepEqual(readRunners(form)?.at(-1), { name: "บี 4", ageGroup: "adult", category: "adult" });
+  assert.deepEqual(readRunners(form)?.at(-1), { name: "บี 4", ageGroup: "adult", tshirtSize: "K10", category: "adult" });
 
   const tooLarge = new FormData();
   for (let i = 0; i <= MAX_RUNNERS; i++) {
     tooLarge.append("runnerName", "Runner");
     tooLarge.append("ageGroup", "adult");
+    tooLarge.append("tshirtSize", "M");
   }
   assert.equal(readRunners(tooLarge), null);
 });
@@ -62,9 +72,9 @@ test("rosters round-trip privately and altered ciphertext is rejected", () => {
       { name: "Legacy Adult", category: "adult" },
     ])));
     assert.deepEqual(openRoster(legacy), [
-      { name: "Legacy Runner", category: "child", ageGroup: undefined, fee: 0 },
-      { name: "Older Runner", category: "child", ageGroup: "age6To12", fee: 0 },
-      { name: "Legacy Adult", category: "adult", ageGroup: undefined, fee: 500 },
+      { name: "Legacy Runner", category: "child", ageGroup: undefined, tshirtSize: undefined, fee: 0 },
+      { name: "Older Runner", category: "child", ageGroup: "age6To12", tshirtSize: undefined, fee: 0 },
+      { name: "Legacy Adult", category: "adult", ageGroup: undefined, tshirtSize: undefined, fee: 500 },
     ]);
     encrypted[28] ^= 1;
     assert.throws(() => unseal(encrypted));

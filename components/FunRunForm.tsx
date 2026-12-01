@@ -4,7 +4,7 @@ import { ArrowUpRight, CheckCircle2, Plus } from "lucide-react";
 import Image from "next/image";
 import { useTranslations } from "next-intl";
 import { useEffect, useRef, useState, type FormEvent } from "react";
-import { AGE_GROUPS, MAX_RECEIPT_BYTES, MAX_RUNNERS, RECEIPT_ACCEPT, runnerFee, type AgeGroup } from "@/lib/fun-run";
+import { AGE_GROUPS, MAX_RECEIPT_BYTES, MAX_RUNNERS, RECEIPT_ACCEPT, TSHIRT_SIZES, runnerFee, type AgeGroup } from "@/lib/fun-run";
 
 const paymentQr = "/images/fun-run-promptpay.png";
 
@@ -20,6 +20,12 @@ function RunnerFields({ index, ageGroup, changeAgeGroup, remove }: {
         <select name="ageGroup" required value={ageGroup} onChange={e => changeAgeGroup(e.target.value as AgeGroup | "")}>
           <option value="" disabled>{t("selectAgeGroup")}</option>
           {AGE_GROUPS.map(group => <option key={group} value={group}>{t(`ageGroups.${group}`)}</option>)}
+        </select>
+      </label>
+      <label><span>{t("tshirtSize")}</span>
+        <select name="tshirtSize" required defaultValue="">
+          <option value="" disabled>{t("selectTshirtSize")}</option>
+          {TSHIRT_SIZES.map(size => <option key={size} value={size}>{size.startsWith("K") ? t("kidsSize", { age: size.slice(1) }) : size}</option>)}
         </select>
       </label>
       {remove && <button type="button" className="run-remove" aria-label={t("removeRunner", { n: index + 1 })} onClick={remove}>{t("remove")}</button>}
