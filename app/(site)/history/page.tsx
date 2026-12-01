@@ -101,7 +101,7 @@ export default function HistoryPage() {
         aria-labelledby="constant-title"
       >
         <div className="wrap">
-          <div className="split-copy history-constant">
+          <div className="split-copy copy-narrow">
             <p className="eyebrow">{t("constant.eyebrow")}</p>
             <h2 id="constant-title">{t.rich("constant.title", { em })}</h2>
             <p className="body-copy">{t("constant.body1")}</p>

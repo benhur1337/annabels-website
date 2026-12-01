@@ -282,107 +282,88 @@
   "CurriculumPage": {
     "metadata": {
       "title": "Our Curriculum | Annabel's Early Years",
-      "description": "How Annabel's combines the British EYFS curriculum with a Reggio Emilia-inspired approach for young children in Bangkok."
+      "description": "Where the wonder of childhood meets the foundations of academic excellence: the British EYFS with a Reggio Emilia-inspired, nature-based and play-based approach in Bangkok."
     },
     "head": {
-      "eyebrow": "Curriculum",
-      "title": "Play is how young children <em>learn best.</em>",
-      "lede": "We follow the British Early Years Foundation Stage (EYFS), a play-based framework for learning and development, and enrich it with a Reggio Emilia-inspired approach and our own international perspective."
+      "eyebrow": "Our Early Years curriculum",
+      "title": "A beautiful childhood. <em>An exceptional foundation for learning.</em>",
+      "lede": "We believe childhood is a precious time for wonder, imagination, discovery and the simple joy of being a child. A time to explore a garden, watch a butterfly, plant a seed, and build something extraordinary from ordinary materials.",
+      "body": [
+        "We cherish these experiences. A close connection with nature, the freedom to explore and the chance to follow one's curiosity create the foundations for a lifelong love of learning.",
+        "Yet behind every meaningful experience lies a clear educational purpose. Our curriculum combines the British Early Years Foundation Stage (EYFS) with a Reggio Emilia-inspired, nature-based and play-based approach, giving children an enriching childhood and a strong academic foundation for their future education."
+      ]
     },
-    "areas": {
-      "eyebrow": "Areas of learning",
-      "title": "Seven areas, <em>one whole child.</em>",
-      "body": "The EYFS sets out what children learn in their earliest years. Three prime areas build the foundations, and four specific areas grow from them.",
-      "prime": {
-        "label": "Prime areas",
-        "summary": "The foundations every other kind of learning depends on.",
-        "items": [
-          {
-            "title": "Personal, social and emotional development",
-            "copy": "Through warm relationships and play together, children learn to understand their feelings, make friends, show empathy, and become independent, responsible learners."
-          },
-          {
-            "title": "Communication and language",
-            "copy": "Conversations, stories, and songs help children express their thoughts and feelings with confidence, and build strong listening, speaking, and understanding."
-          },
-          {
-            "title": "Physical development",
-            "copy": "Running, climbing, balancing, drawing, and early writing build coordination, strength, and fine motor control, and the confidence that comes with them."
-          }
-        ]
-      },
-      "specific": {
-        "label": "Specific areas",
-        "summary": "The skills and knowledge that grow from those foundations, explored hands-on indoors and out.",
-        "items": [
-          {
-            "title": "Literacy",
-            "copy": "Stories, rhymes, and mark-making help children become confident readers and writers."
-          },
-          {
-            "title": "Mathematics",
-            "copy": "Counting, sorting, building, and measuring develop children's understanding of number, pattern, and problem-solving."
-          },
-          {
-            "title": "Understanding the world",
-            "copy": "Children explore and make sense of the world around them, observing, questioning, and experimenting in the classroom and the garden."
-          },
-          {
-            "title": "Expressive arts and design",
-            "copy": "Art, music, dance, role play, construction, and imaginative play give children many ways to explore ideas and express themselves."
-          }
-        ]
-      }
+    "nature": {
+      "eyebrow": "Nature",
+      "title": "Inspired by nature, <em>driven by curiosity.</em>",
+      "body": [
+        "Nature is an essential part of everyday life at Annabel's. Our gardens are natural extensions of our classrooms, offering endless opportunities for exploration, investigation, creativity and discovery.",
+        "Children experience the changing natural world firsthand. They grow plants, observe insects, experiment with water, explore natural materials and discover the relationships between living things.",
+        "These experiences nurture far more than an appreciation of nature. They encourage scientific thinking, language development, mathematical understanding, problem-solving and the confidence to ask questions and seek answers. Our teachers skilfully extend each discovery, turning moments of curiosity into meaningful opportunities for learning."
+      ],
+      "pull": "The garden is not separate from our curriculum. It is an integral part of it.",
+      "imageAlt": "A toddler cooking with leaves and flowers at the thatched mud kitchen in the garden, watched by an adult",
+      "imageCaption": "The garden mud kitchen"
     },
-    "learning": {
-      "eyebrow": "How children learn",
-      "title": "Three habits of <em>a confident learner.</em>",
-      "body": "The EYFS also describes the characteristics of effective learning: how children approach learning, not only what they learn. We notice and nurture them every day.",
-      "items": [
-        {
-          "title": "Playing and exploring",
-          "copy": "Investigating and experimenting, which builds creativity, imagination, and problem-solving."
-        },
-        {
-          "title": "Active learning",
-          "copy": "Staying involved and trying again, which builds concentration, persistence, and self-motivation."
-        },
-        {
-          "title": "Creating and thinking critically",
-          "copy": "Making connections and trying different approaches, which builds reasoning and decision-making."
-        }
+    "play": {
+      "eyebrow": "Play",
+      "title": "Learning through play, <em>growing through discovery.</em>",
+      "body": [
+        "Inspired by the Reggio Emilia philosophy, we see children as capable, creative and naturally curious learners. Our classrooms are thoughtfully designed as inviting spaces that encourage children to investigate, experiment, collaborate and express their ideas.",
+        "Through construction, imaginative play, art, science, sensory experiences and purposeful exploration, children develop independence, creativity, communication and critical thinking. They have the freedom to make choices and follow their interests, while our teachers carefully guide and extend their learning.",
+        "Play and academic learning are not opposites. When thoughtfully planned and supported by knowledgeable teachers, play becomes a powerful way for children to develop understanding, confidence and essential skills."
       ],
       "imageAlt": "A toddler crawling across a giant sheet of finger paint on the lawn"
     },
-    "reggio": {
-      "eyebrow": "Reggio Emilia inspiration",
-      "title": "A hundred ways of <em>thinking and learning.</em>",
-      "body": "Children at Annabel's draw, sculpt, dance, move, and role-play. Inspired by Reggio Emilia, we value each of these as a language for showing what a child understands.",
+    "academic": {
+      "eyebrow": "Academic foundations",
+      "title": "Strong <em>academic foundations.</em>",
+      "body": [
+        "Alongside our nature-inspired and play-based approach, we place great importance on academic development and school readiness. Our curriculum follows the seven areas of learning within the EYFS, ensuring a balanced and progressive education."
+      ],
       "items": [
         {
-          "title": "The environment as a teacher",
-          "copy": "Light-filled classrooms and our atelier are full of interesting materials that spark curiosity and invite exploration."
+          "title": "Literacy and language",
+          "copy": "From the earliest years, children develop communication, vocabulary, listening skills and an enjoyment of books and storytelling. Through a carefully sequenced approach to phonics, they begin recognising letters and their sounds, progressing towards blending, early reading, writing and confident communication."
         },
         {
-          "title": "Capable children",
-          "copy": "Each child takes the lead in their own exploration, with teachers guiding them towards goals they can enjoy."
+          "title": "Mathematics",
+          "copy": "Children develop strong foundations in number, counting, patterns, shapes, measurement and mathematical reasoning. Practical experiences, purposeful games and teacher-guided activities help them build a genuine understanding of mathematical concepts rather than simply memorising answers."
         },
         {
-          "title": "Learning together",
-          "copy": "Teachers observe and guide rather than simply instruct, and children's questions are always valued."
+          "title": "Understanding the world",
+          "copy": "Through science, nature, exploration and investigation, children learn to observe, question, predict and make connections. These experiences develop curiosity and the early thinking skills that support future scientific and academic learning."
         },
         {
-          "title": "Making learning visible",
-          "copy": "We document learning in photos, notes, and children's work, shared with families on Seesaw and in personal Learning Journey books."
+          "title": "Personal, social and physical development",
+          "copy": "We place equal importance on confidence, independence, resilience, kindness, physical development and emotional well-being: qualities that help children flourish both in school and beyond."
         }
+      ]
+    },
+    "teaching": {
+      "eyebrow": "Teaching and progress",
+      "title": "Purposeful teaching, <em>meaningful progress.</em>",
+      "body": [
+        "Our approach carefully balances child-initiated exploration with intentional, teacher-guided learning. Teachers observe children's development, plan progressive learning experiences and introduce new knowledge and skills at the right stage.",
+        "Through ongoing assessment, we recognise each child's achievements, identify their next steps and provide the support and challenge they need to make meaningful progress.",
+        "As children move through our kindergarten, the curriculum builds systematically, strengthening their knowledge, independence and readiness for the academic expectations of their next school."
       ],
-      "imageAlt": "A teacher and a child exploring coloured light through a clear sheet",
-      "imageCaption": "Exploring projected light"
+      "imageAlt": "A teacher crouching beside a girl in the sandpit as they play with toy dinosaurs",
+      "imageCaption": "Guided play in the sandpit"
+    },
+    "future": {
+      "eyebrow": "Looking ahead",
+      "title": "Preparing children for <em>a bright future.</em>",
+      "body": [
+        "We want our children to leave us with wonderful memories of childhood: gardens explored, friendships formed, discoveries made and the excitement of learning.",
+        "We also want them to leave with strong foundations in literacy, mathematics, communication and independent thinking that will support their future academic success. Children learn best when they feel happy, secure, valued and inspired."
+      ],
+      "pull": "Our promise is to nurture the wonder of childhood while providing the knowledge, skills and confidence for every child to thrive."
     },
     "cta": {
       "eyebrow": "See it in action",
-      "title": "Watch the curriculum <em>come to life.</em>",
-      "body": "Join us for a morning tour and see how a day of play adds up to real learning.",
+      "title": "A confident beginning. <em>A lifelong love of learning.</em>",
+      "body": "Join us for a morning tour and see our curriculum come to life in the classrooms and gardens.",
       "button": "Book a tour"
     }
   },
