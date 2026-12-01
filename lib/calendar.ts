@@ -125,7 +125,7 @@ export const calendarRanges: CalendarRange[] = [
       },
       {
         anchor: "2027-06-01",
-        events: [{ id: "k2Graduation", start: "2027-06-16" }],
+        events: [{ id: "k2MovingUp", start: "2027-06-16" }],
       },
       {
         anchor: "2027-07-01",
