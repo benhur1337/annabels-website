@@ -1,4 +1,9 @@
 import { escapeHtml } from "@/app/api/inquiries/emails";
+import messages from "@/messages/en.json";
+
+export function tshirtLabel(size: string) {
+  return size.startsWith("K") ? messages.FunRun.kidsSize.replace("{age}", size.slice(1)) : size;
+}
 
 export function registrationsCsv(rows: string[][]) {
   function cell(value: string) {

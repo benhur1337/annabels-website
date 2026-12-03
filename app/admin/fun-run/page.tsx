@@ -21,6 +21,7 @@ export default async function FunRunSubmissions() {
           <p className="admin-empty-note">January 2027 · {rows.length} registrations · {totalRunners} runners</p>
         </div>
         <div className="admin-panel-actions">
+          <a className="admin-btn-quiet" href="/admin/fun-run/bibs">Generate Bibs</a>
           <a className="admin-btn-quiet" href="/admin/fun-run/export">Download CSV</a>
           <a className="admin-btn" href="/admin/fun-run/export?format=excel">Download for Excel</a>
         </div>

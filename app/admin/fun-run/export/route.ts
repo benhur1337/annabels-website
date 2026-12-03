@@ -1,7 +1,7 @@
 import { currentAdmin } from "@/lib/auth";
 import { sql } from "@/lib/db";
 import { openRoster } from "@/lib/fun-run-storage";
-import { registrationsCsv, registrationsExcel } from "@/lib/fun-run-export";
+import { registrationsCsv, registrationsExcel, tshirtLabel } from "@/lib/fun-run-export";
 import messages from "@/messages/en.json";
 
 export async function GET(request: Request) {
@@ -15,7 +15,7 @@ export async function GET(request: Request) {
     for (const runner of openRoster(row.roster)) {
       rows.push([row.id, row.created_at.toISOString(), row.email, String(row.runner_count), runner.name,
         runner.ageGroup ? messages.FunRun.ageGroups[runner.ageGroup] : "",
-        runner.tshirtSize?.startsWith("K") ? messages.FunRun.kidsSize.replace("{age}", runner.tshirtSize.slice(1)) : runner.tshirtSize ?? "",
+        runner.tshirtSize ? tshirtLabel(runner.tshirtSize) : "",
         runner.category === "adult" ? "Adult" : "Child", String(runner.fee),
         row.confirmation_sent ? "Sent" : "Unsent", row.receipt_type ? new URL(`/admin/fun-run/${row.id}/receipt`, request.url).href : ""]);
     }
