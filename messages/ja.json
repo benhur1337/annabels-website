@@ -860,6 +860,12 @@
     "selectAgeGroup": "年齢区分を選択",
     "tshirtSize": "Tシャツサイズ",
     "selectTshirtSize": "Tシャツサイズを選択",
+    "distance": "距離",
+    "selectDistance": "距離を選択",
+    "distances": {
+      "3k": "3km",
+      "5k": "5km"
+    },
     "kidsSize": "キッズ {age}",
     "ageGroups": {
       "under6": "6歳未満",
@@ -877,7 +883,7 @@
     "submit": "申し込む",
     "sending": "送信中…",
     "receiptError": "3 MB以下のJPG、PNGまたはPDFを選んでください。",
-    "invalid": "メールアドレス、参加者全員の氏名・年齢区分・Tシャツサイズ、同意欄をご確認ください。",
+    "invalid": "メールアドレス、参加者全員の氏名・年齢区分・距離・Tシャツサイズ、同意欄をご確認ください。",
     "retry": "送信を確認できませんでした。同じ情報と支払い証明でもう一度お試しください。",
     "success": "お申し込みを受け付けました",
     "review": "ご参加ありがとうございます。園でお支払い内容を確認します。",

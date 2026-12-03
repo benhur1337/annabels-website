@@ -28,7 +28,7 @@ export function receiptType(bytes: Buffer) {
 }
 
 export function openRoster(bytes: Buffer) {
-  const runners: (Omit<Runner, "ageGroup" | "tshirtSize"> & Partial<Pick<Runner, "ageGroup" | "tshirtSize">> & { fee?: number })[] = JSON.parse(unseal(bytes).toString());
+  const runners: (Omit<Runner, "ageGroup" | "distance" | "tshirtSize"> & Partial<Pick<Runner, "ageGroup" | "distance" | "tshirtSize">> & { fee?: number })[] = JSON.parse(unseal(bytes).toString());
   // Older registrations charged adults ฿500 and children entered free.
-  return runners.map(({ name, category, ageGroup, tshirtSize, fee }) => ({ name, category, ageGroup, tshirtSize, fee: fee ?? (category === "adult" ? 500 : 0) }));
+  return runners.map(({ name, category, ageGroup, distance, tshirtSize, fee }) => ({ name, category, ageGroup, distance, tshirtSize, fee: fee ?? (category === "adult" ? 500 : 0) }));
 }

@@ -13,7 +13,7 @@ export async function GET() {
     for (const runner of openRoster(row.roster)) {
       const number = String(files.length + 1).padStart(3, "0");
       const slug = runner.name.normalize("NFC").replace(/[^\p{L}\p{N}]+/gu, "-").replace(/^-|-$/g, "").slice(0, 40);
-      files.push({ name: `bib-${number}${slug && "-" + slug}.svg`, data: Buffer.from(bibSvg(number, runner)) });
+      files.push({ name: `bib-${number}${runner.distance ? "-" + runner.distance : ""}${slug && "-" + slug}.svg`, data: Buffer.from(bibSvg(number, runner)) });
     }
   }
   return new Response(new Uint8Array(zip(files)), { headers: {

@@ -860,6 +860,12 @@
     "selectAgeGroup": "Select an age group",
     "tshirtSize": "T-shirt size",
     "selectTshirtSize": "Select a t-shirt size",
+    "distance": "Distance",
+    "selectDistance": "Select a distance",
+    "distances": {
+      "3k": "3 km",
+      "5k": "5 km"
+    },
     "kidsSize": "Kids {age}",
     "ageGroups": {
       "under6": "Under 6",
@@ -877,7 +883,7 @@
     "submit": "Submit registration",
     "sending": "Submitting…",
     "receiptError": "Choose a JPG, PNG or PDF receipt up to 3 MB.",
-    "invalid": "Check the contact email, each runner’s name, age group and t-shirt size, and the consent box.",
+    "invalid": "Check the contact email, each runner’s name, age group, distance and t-shirt size, and the consent box.",
     "retry": "We couldn’t confirm your submission. Please try again with the same details and receipt.",
     "success": "Registration received",
     "review": "Thank you for joining us. The school will review your payment receipt.",

@@ -10,11 +10,12 @@ export async function GET(request: Request) {
     SELECT id, created_at, email, roster, runner_count, confirmation_sent, receipt_type
     FROM fun_run_registrations ORDER BY created_at DESC, id
   `;
-  const rows = [["Registration reference", "Submitted (UTC)", "Contact email", "Group size", "Runner name", "Age group", "T-shirt size", "Entry", "Entry fee (THB)", "Auto-reply", "Receipt (admin sign-in required)"]];
+  const rows = [["Registration reference", "Submitted (UTC)", "Contact email", "Group size", "Runner name", "Age group", "Distance", "T-shirt size", "Entry", "Entry fee (THB)", "Auto-reply", "Receipt (admin sign-in required)"]];
   for (const row of submissions) {
     for (const runner of openRoster(row.roster)) {
       rows.push([row.id, row.created_at.toISOString(), row.email, String(row.runner_count), runner.name,
         runner.ageGroup ? messages.FunRun.ageGroups[runner.ageGroup] : "",
+        runner.distance ? messages.FunRun.distances[runner.distance] : "",
         runner.tshirtSize ? tshirtLabel(runner.tshirtSize) : "",
         runner.category === "adult" ? "Adult" : "Child", String(runner.fee),
         row.confirmation_sent ? "Sent" : "Unsent", row.receipt_type ? new URL(`/admin/fun-run/${row.id}/receipt`, request.url).href : ""]);

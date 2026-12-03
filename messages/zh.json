@@ -860,6 +860,12 @@
     "selectAgeGroup": "请选择年龄组",
     "tshirtSize": "T恤尺码",
     "selectTshirtSize": "请选择T恤尺码",
+    "distance": "距离",
+    "selectDistance": "请选择距离",
+    "distances": {
+      "3k": "3公里",
+      "5k": "5公里"
+    },
     "kidsSize": "儿童 {age}",
     "ageGroups": {
       "under6": "未满6岁",
@@ -877,7 +883,7 @@
     "submit": "提交报名",
     "sending": "正在提交…",
     "receiptError": "请选择一份不超过 3 MB 的 JPG、PNG 或 PDF 付款凭证。",
-    "invalid": "请检查邮箱及每位跑者的姓名、年龄组和T恤尺码，并勾选同意框。",
+    "invalid": "请检查邮箱及每位跑者的姓名、年龄组、距离和T恤尺码，并勾选同意框。",
     "retry": "暂时无法确认报名是否成功。请使用相同的资料和付款凭证重试。",
     "success": "已收到报名",
     "review": "感谢参与。学校将核对您的付款凭证。",
