@@ -31,7 +31,7 @@ function RunnerFields({ index, ageGroup, changeAgeGroup, remove }: {
       <label><span>{t("tshirtSize")}</span>
         <select name="tshirtSize" required defaultValue="">
           <option value="" disabled>{t("selectTshirtSize")}</option>
-          {TSHIRT_SIZES.map(size => <option key={size} value={size}>{size.startsWith("K") ? t("kidsSize", { age: size.slice(1) }) : size}</option>)}
+          {TSHIRT_SIZES.map(size => <option key={size} value={size}>{size}</option>)}
         </select>
       </label>
       {remove && <button type="button" className="run-remove" aria-label={t("removeRunner", { n: index + 1 })} onClick={remove}>{t("remove")}</button>}

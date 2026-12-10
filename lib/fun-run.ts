@@ -5,8 +5,8 @@ export const RECEIPT_ACCEPT = "image/jpeg,image/png,application/pdf";
 
 export const AGE_GROUPS = ["under6", "age6To12", "age13To17", "adult"] as const;
 export type AgeGroup = (typeof AGE_GROUPS)[number];
-// "K" sizes are children's sizes by age, labelled with the kidsSize message.
-export const TSHIRT_SIZES = ["K4", "K6", "K8", "K10", "K12", "XS", "S", "M", "L", "XL", "XXL"] as const;
+// Older registrations may hold retired sizes (K4–K12, XS, S, XXL); tshirtLabel still renders them.
+export const TSHIRT_SIZES = ["M", "L", "XL"] as const;
 export type TshirtSize = (typeof TSHIRT_SIZES)[number];
 export const DISTANCES = ["3k", "5k"] as const;
 export type Distance = (typeof DISTANCES)[number];

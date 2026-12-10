@@ -22,7 +22,7 @@ export default function FunRunPage() {
           <p className="body-copy">{t("intro")}</p>
           <p className="run-fee">{t("fee", { amount: RUNNER_FEE_BAHT })} {t("free")}</p>
           <div className="arch-frame aside-photo">
-            <ProtectedPhoto src="/media/photos/garden-movement.webp" alt="" width={1280} height={852} sizes="(max-width: 960px) 92vw, 37vw" />
+            <ProtectedPhoto src="/media/photos/fun-run.webp" alt="" width={1280} height={1062} sizes="(max-width: 960px) 92vw, 37vw" />
           </div>
           <p className="body-copy">{t("paymentHelp")}</p>
           <ul className="detail-list">
